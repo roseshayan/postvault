@@ -278,6 +278,7 @@ return array (
     'Server capabilities verified for safe chunked backup processing.' => 'قابلیت‌های سرور برای بکاپ‌گیری دسته‌ای و امن بررسی شده‌اند.',
     'Settings' => 'تنظیمات و لایسنس',
     'Settings saved successfully.' => 'تنظیمات با موفقیت ذخیره شد.',
+    'Shayan Namayandeh' => 'شایان نماینده',
     'Show Persian Jalali dates inside tables and reports' => 'نمایش تاریخ‌های شمسی داخل جداول و گزارش‌ها',
     'Site Content Items' => 'مجموع محتوای سایت',
     'Size' => 'حجم',

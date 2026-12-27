@@ -1,0 +1,82 @@
+/* PostVault Scoped RemixIcon Subset (Apache 2.0) - Zero WP Admin Collisions */
+@font-face {
+  font-family: "pv-remixicon";
+  src: url("../fonts/remixicon/remixicon.woff2?v=4.9.1") format("woff2");
+  font-display: block;
+}
+
+.postvault-wrap [class^="ri-"],
+.postvault-wrap [class*=" ri-"] {
+  font-family: "pv-remixicon" !important;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 1;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  vertical-align: middle;
+}
+
+.postvault-wrap .ri-add-circle-line:before { content: "\ea11"; }
+.postvault-wrap .ri-alert-line:before { content: "\ea21"; }
+.postvault-wrap .ri-archive-drawer-line:before { content: "\ea46"; }
+.postvault-wrap .ri-archive-line:before { content: "\ea48"; }
+.postvault-wrap .ri-article-line:before { content: "\ea7e"; }
+.postvault-wrap .ri-brush-line:before { content: "\eb01"; }
+.postvault-wrap .ri-calendar-check-line:before { content: "\eb23"; }
+.postvault-wrap .ri-calendar-event-line:before { content: "\eb25"; }
+.postvault-wrap .ri-calendar-schedule-line:before { content: "\f3f2"; }
+.postvault-wrap .ri-check-line:before { content: "\eb7b"; }
+.postvault-wrap .ri-checkbox-circle-line:before { content: "\eb81"; }
+.postvault-wrap .ri-close-circle-line:before { content: "\eb97"; }
+.postvault-wrap .ri-close-line:before { content: "\eb99"; }
+.postvault-wrap .ri-code-s-slash-line:before { content: "\ebad"; }
+.postvault-wrap .ri-dashboard-3-line:before { content: "\ec12"; }
+.postvault-wrap .ri-database-2-line:before { content: "\ec16"; }
+.postvault-wrap .ri-delete-bin-6-line:before { content: "\ec26"; }
+.postvault-wrap .ri-delete-bin-line:before { content: "\ec2a"; }
+.postvault-wrap .ri-download-2-line:before { content: "\ec54"; }
+.postvault-wrap .ri-download-cloud-2-line:before { content: "\ec56"; }
+.postvault-wrap .ri-error-warning-line:before { content: "\eca1"; }
+.postvault-wrap .ri-external-link-line:before { content: "\ecaf"; }
+.postvault-wrap .ri-eye-line:before { content: "\ecb5"; }
+.postvault-wrap .ri-file-code-line:before { content: "\ecd1"; }
+.postvault-wrap .ri-file-copy-line:before { content: "\ecd5"; }
+.postvault-wrap .ri-file-list-3-line:before { content: "\ecef"; }
+.postvault-wrap .ri-file-search-line:before { content: "\ed05"; }
+.postvault-wrap .ri-file-warning-line:before { content: "\ed19"; }
+.postvault-wrap .ri-filter-3-line:before { content: "\ed25"; }
+.postvault-wrap .ri-fingerprint-line:before { content: "\ed31"; }
+.postvault-wrap .ri-folder-3-line:before { content: "\ed54"; }
+.postvault-wrap .ri-folder-zip-line:before { content: "\ed88"; }
+.postvault-wrap .ri-hard-drive-2-line:before { content: "\edf9"; }
+.postvault-wrap .ri-heart-pulse-line:before { content: "\ee11"; }
+.postvault-wrap .ri-history-line:before { content: "\ee17"; }
+.postvault-wrap .ri-image-2-line:before { content: "\ee45"; }
+.postvault-wrap .ri-image-edit-line:before { content: "\ee49"; }
+.postvault-wrap .ri-image-line:before { content: "\ee4b"; }
+.postvault-wrap .ri-inbox-archive-line:before { content: "\ee4d"; }
+.postvault-wrap .ri-information-line:before { content: "\ee59"; }
+.postvault-wrap .ri-key-2-line:before { content: "\ee6f"; }
+.postvault-wrap .ri-loader-4-line:before { content: "\eec6"; }
+.postvault-wrap .ri-lock-2-line:before { content: "\eecc"; }
+.postvault-wrap .ri-pause-circle-line:before { content: "\efd6"; }
+.postvault-wrap .ri-pause-line:before { content: "\efd8"; }
+.postvault-wrap .ri-play-circle-line:before { content: "\f009"; }
+.postvault-wrap .ri-play-line:before { content: "\f00b"; }
+.postvault-wrap .ri-refresh-line:before { content: "\f064"; }
+.postvault-wrap .ri-rocket-line:before { content: "\f096"; }
+.postvault-wrap .ri-save-3-line:before { content: "\f0b1"; }
+.postvault-wrap .ri-search-eye-line:before { content: "\f0cf"; }
+.postvault-wrap .ri-settings-4-line:before { content: "\f0e8"; }
+.postvault-wrap .ri-shield-check-line:before { content: "\f100"; }
+.postvault-wrap .ri-shield-keyhole-line:before { content: "\f107"; }
+.postvault-wrap .ri-shield-line:before { content: "\f108"; }
+.postvault-wrap .ri-stack-line:before { content: "\f181"; }
+.postvault-wrap .ri-stop-circle-line:before { content: "\f19f"; }
+.postvault-wrap .ri-terminal-box-line:before { content: "\f1f6"; }
+.postvault-wrap .ri-time-line:before { content: "\f20f"; }
+.postvault-wrap .ri-tools-line:before { content: "\f21b"; }
+.postvault-wrap .ri-user-line:before { content: "\f264"; }

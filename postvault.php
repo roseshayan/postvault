@@ -1,13 +1,13 @@
 <?php
 /**
  * Plugin Name:       PostVault - Content Backup & PHP Migration
- * Plugin URI:        https://postvault.ir
+ * Plugin URI:        https://postvault.devshayan.ir
  * Description:       Commercial WordPress content backup and migration engine that exports posts, pages, custom post types, taxonomies, comments, SEO metadata, ACF fields, featured images, and in-content media into structured JSON, SQL, CSV, HTML, Markdown, and WXR packages with a standalone PHP importer kit.
  * Version:           1.0.0
  * Requires at least: 5.8
  * Requires PHP:      7.4
- * Author:            PostVault Studio
- * Author URI:        https://postvault.ir
+ * Author:            Shayan Namayandeh
+ * Author URI:        https://devshayan.ir
  * License:           GPL-2.0-or-later
  * License URI:       https://www.gnu.org/licenses/gpl-2.0.html
  * Text Domain:       postvault

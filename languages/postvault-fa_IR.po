@@ -838,6 +838,9 @@ msgstr "تنظیمات و لایسنس"
 msgid "Settings saved successfully."
 msgstr "تنظیمات با موفقیت ذخیره شد."
 
+msgid "Shayan Namayandeh"
+msgstr "شایان نماینده"
+
 msgid "Show Persian Jalali dates inside tables and reports"
 msgstr "نمایش تاریخ‌های شمسی داخل جداول و گزارش‌ها"
 

@@ -35,12 +35,14 @@ $excludePrefixes = [
     'vendor/',
     'tests/',
     'marketing/',
+    'marketplace/',
     'scripts/',
     'docs/',
     '.gitignore',
     '.gitattributes',
     'composer.json',
     'README.md',
+    'README.fa.md',
 ];
 
 $zip = new ZipArchive();

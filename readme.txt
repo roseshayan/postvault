@@ -1,5 +1,5 @@
 === PostVault - Content Backup & PHP Migration ===
-Contributors: postvaultstudio
+Contributors: roseshayan
 Tags: backup, export, migration, php, json, sql, markdown, media, rtl, jalali
 Requires at least: 5.8
 Tested up to: 6.9
@@ -8,7 +8,7 @@ Stable tag: 1.0.0
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
-Commercial WordPress content backup and custom PHP migration suite with smart media extraction, multi-format export bundles, and a standalone PHP Importer SDK.
+Commercial WordPress content backup and custom PHP migration suite developed by Shayan Namayandeh (https://devshayan.ir).
 
 == Description ==
 

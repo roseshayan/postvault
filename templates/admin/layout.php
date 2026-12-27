@@ -97,7 +97,10 @@ $dir_attr = $is_rtl ? 'rtl' : 'ltr';
 
     <footer class="pv-footer">
         <span><i class="ri-lock-2-line"></i> <?php esc_html_e('Protected local backup storage with SHA-256 integrity verification.', 'postvault'); ?></span>
-        <span class="pv-mono">PostVault v<?php echo esc_html(POSTVAULT_VERSION); ?></span>
+        <span class="pv-footer-right">
+            <a href="https://devshayan.ir" target="_blank" rel="noopener noreferrer" class="pv-footer-link"><?php esc_html_e('Shayan Namayandeh', 'postvault'); ?></a>
+            <span class="pv-mono">PostVault v<?php echo esc_html(POSTVAULT_VERSION); ?></span>
+        </span>
     </footer>
 
     <div id="pv-modal" class="pv-modal" hidden>

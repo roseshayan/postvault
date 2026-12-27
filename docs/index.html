@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PostVault (پُست‌والت) — بکاپ مقالات و مهاجرت وردپرس به PHP اختصاصی</title>
+  <meta name="description" content="افزونه وردپرس پُست‌والت تمام مقالات، تصاویر شاخص و داخل محتوا، گالری، دیدگاه‌ها و سئوی Yoast و Rank Math را با کیت ایمپورت مستقل PHP و هش SHA-256 برای انتقال به سایت اختصاصی خروجی می‌گیرد.">
+  <meta name="author" content="شایان نماینده — devshayan.ir">
+  <link rel="canonical" href="https://postvault.devshayan.ir/">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="fa_IR">
+  <meta property="og:title" content="PostVault (پُست‌والت) — بکاپ مقالات و مهاجرت وردپرس به PHP اختصاصی">
+  <meta property="og:description" content="خروجی ساختاریافته JSON، SQL، CSV، HTML و Markdown همراه با استخراج تمام تصاویر، بازنویسی خودکار آدرس‌ها و کیت ایمپورت مستقل PHP.">
+  <meta property="og:image" content="assets/screenshots/dashboard.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/svg+xml" href="assets/images/postvault-icon.svg">
+  <link rel="stylesheet" href="style.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "PostVault",
+    "alternateName": "پُست‌والت",
+    "softwareVersion": "1.0.0",
+    "operatingSystem": "WordPress 5.8+, PHP 7.4 - 8.5",
+    "applicationCategory": "DeveloperApplication",
+    "url": "https://postvault.devshayan.ir",
+    "author": {
+      "@type": "Person",
+      "name": "شایان نماینده",
+      "url": "https://devshayan.ir"
+    },
+    "license": "https://www.gnu.org/licenses/gpl-2.0.html"
+  }
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a href="#top" class="brand">
+        <img src="assets/images/postvault-icon.svg" alt="PostVault" class="brand-mark" width="28" height="28">
+        <span class="ltr">PostVault</span>
+        <span class="brand-fa">پُست‌والت</span>
+      </a>
+      <nav class="nav-links" aria-label="بخش‌های صفحه">
+        <a href="#screenshots">تصاویر افزونه</a>
+        <a href="#compare">چرا پُست‌والت</a>
+        <a href="#bundle">ساختار بسته</a>
+        <a href="#importer">ایمپورت PHP</a>
+        <a href="#specs">مشخصات</a>
+        <a href="#faq">سوالات متداول</a>
+      </nav>
+      <a href="https://github.com/roseshayan/postvault" target="_blank" rel="noopener noreferrer" class="nav-cta">
+        <span class="ltr">GitHub</span>
+      </a>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="container">
+        <span class="hero-eyebrow">WORDPRESS TO CUSTOM PHP · v1.0.0</span>
+        <h1>مقالات وردپرس را تمیز و بدون لینک شکسته به PHP اختصاصی منتقل کنید.</h1>
+        <p class="hero-lead">
+          پُست‌والت نوشته‌ها، برگه‌ها و پست‌تایپ‌های سفارشی را به‌همراه تصاویر شاخص، تصاویر داخل محتوا، گالری‌ها، دیدگاه‌ها و سئوی Yoast و Rank Math در یک بسته ZIP تاییدشده با هش <span class="ltr mono">SHA-256</span> تحویل می‌دهد. داخل همان بسته، کیت مستقل PHP قرار دارد تا بدون وابستگی به وردپرس، مقالات را داخل دیتابیس خودتان ثبت کنید.
+        </p>
+        <div class="hero-actions">
+          <a href="#importer" class="btn btn-primary">مشاهده نحوه ایمپورت در PHP</a>
+          <a href="https://github.com/roseshayan/postvault" target="_blank" rel="noopener noreferrer" class="btn btn-outline">سورس و مستندات در گیت‌هاب</a>
+        </div>
+        <div class="hero-meta">
+          <span>توسعه‌دهنده: <a href="https://devshayan.ir" target="_blank" rel="noopener noreferrer">شایان نماینده</a></span>
+          <span class="ltr">WordPress 5.8+ (tested 7.2)</span>
+          <span class="ltr">PHP 7.4 - 8.5</span>
+          <span>فونت و آیکون کاملاً آفلاین</span>
+          <span class="ltr">GPL-2.0-or-later</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="screenshots" class="preview-section">
+      <div class="container">
+        <div class="preview-bar">
+          <div class="tab-strip" role="tablist" aria-label="تصاویر محیط افزونه">
+            <button type="button" class="shot-tab is-active" data-shot="dashboard">داشبورد</button>
+            <button type="button" class="shot-tab" data-shot="export">خروجی جدید</button>
+            <button type="button" class="shot-tab" data-shot="archives">آرشیو و SHA-256</button>
+            <button type="button" class="shot-tab" data-shot="schedules">زمان‌بندی</button>
+            <button type="button" class="shot-tab" data-shot="importer">کیت ایمپورت</button>
+            <button type="button" class="shot-tab" data-shot="settings">تنظیمات</button>
+          </div>
+        </div>
+        <div class="shot-frame">
+          <div class="shot-chrome">
+            <span class="shot-dots" aria-hidden="true"><span></span><span></span><span></span></span>
+            <span id="shot-path">wp-admin/admin.php?page=postvault&amp;tab=dashboard</span>
+          </div>
+          <img id="shot-img" class="shot-img" src="assets/screenshots/dashboard.png" alt="نمای داشبورد افزونه پُست‌والت">
+        </div>
+        <p id="shot-caption" class="shot-caption">داشبورد اصلی پُست‌والت: وضعیت آرشیوها، فضای مصرفی و بررسی سلامت محیط سرور (PHP، ZipArchive، DOM، mbstring و دسترسی نوشتن).</p>
+      </div>
+    </section>
+
+    <section id="compare" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-label">01 / COMPARISON</span>
+          <h2>تفاوت خروجی XML پیش‌فرض وردپرس با پُست‌والت</h2>
+          <p class="section-desc">ابزار برون‌ریزی داخلی وردپرس برای انتقال به یک وردپرس دیگر طراحی شده است، نه برای تیمی که می‌خواهد سایت را روی کدنویسی اختصاصی PHP بالا بیاورد.</p>
+        </div>
+        <div class="table-wrap">
+          <table class="compare">
+            <thead>
+              <tr>
+                <th>بخش</th>
+                <th>خروجی XML پیش‌فرض وردپرس</th>
+                <th>پُست‌والت (PostVault)</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td class="col-topic">تصاویر و رسانه</td>
+                <td class="col-old">فقط لینک فایل‌ها به دامنه قدیمی در متن باقی می‌ماند؛ دانلود و بازنویسی با خودتان است.</td>
+                <td class="col-pv">استخراج خودکار تصویر شاخص، متن، srcset، گالری، بلوک گوتنبرگ و CSS پس‌زمینه به‌همراه بازنویسی مسیر در HTML و Markdown.</td>
+              </tr>
+              <tr>
+                <td class="col-topic">فایل‌های تکراری</td>
+                <td class="col-old">بدون بررسی تکراری بودن یا سلامت فایل‌ها.</td>
+                <td class="col-pv">حذف تکراری بر اساس هش <span class="ltr mono">SHA-256</span> و اصلاح خودکار لینک‌های تمام مقالات ارجاع‌دهنده.</td>
+              </tr>
+              <tr>
+                <td class="col-topic">فرمت خروجی</td>
+                <td class="col-old">فقط یک فایل XML با ساختار مخصوص وردپرس.</td>
+                <td class="col-pv">انتخاب همزمان از میان <span class="ltr mono">JSON</span>، <span class="ltr mono">SQL (utf8mb4)</span>، <span class="ltr mono">CSV</span>، <span class="ltr mono">HTML</span>، <span class="ltr mono">Markdown</span> و <span class="ltr mono">WXR</span>.</td>
+              </tr>
+              <tr>
+                <td class="col-topic">هاست‌های اشتراکی</td>
+                <td class="col-old">روی سایت‌های پرمحتوا با خطای Timeout یا Memory Limit متوقف می‌شود.</td>
+                <td class="col-pv">صف دسته‌ای ۵ مرحله‌ای AJAX با امکان توقف موقت، ادامه و بسته‌بندی تکه‌ای ZIP.</td>
+              </tr>
+              <tr>
+                <td class="col-topic">ایمپورت در سایت جدید</td>
+                <td class="col-old">نیازمند نوشتن پارسر اختصاصی XML از صفر.</td>
+                <td class="col-pv">کیت آماده <span class="ltr mono">PostVaultImporter.php</span> و ابزار CLI بدون وابستگی به وردپرس و Composer.</td>
+              </tr>
+              <tr>
+                <td class="col-topic">بررسی تصاویر شکسته</td>
+                <td class="col-old">تا بعد از مهاجرت متوجه فایل‌های حذف‌شده نمی‌شوید.</td>
+                <td class="col-pv">حالت <span class="ltr mono">Dry-Run</span> پیش از شروع بکاپ، لیست دقیق تصاویر مفقود و نمونه JSON را نمایش می‌دهد.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section id="bundle" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-label">02 / PACKAGE STRUCTURE</span>
+          <h2>داخل بسته ZIP خروجی دقیقاً چه فایل‌هایی قرار می‌گیرد؟</h2>
+          <p class="section-desc">روی هر فایل کلیک کنید تا نمونه واقعی تولیدشده از اجرای تست زنده روی وردپرس را ببینید.</p>
+        </div>
+        <div class="explorer">
+          <div class="explorer-tree">
+            <div class="tree-title">postvault-backup.zip</div>
+            <button type="button" class="tree-btn is-active" data-file="manifest.json">
+              <span>manifest.json</span><span class="tree-tag">هش</span>
+            </button>
+            <button type="button" class="tree-btn" data-file="json/posts.json">
+              <span>json/posts.json</span><span class="tree-tag">مقالات</span>
+            </button>
+            <button type="button" class="tree-btn" data-file="json/media_map.json">
+              <span>json/media_map.json</span><span class="tree-tag">رسانه</span>
+            </button>
+            <button type="button" class="tree-btn" data-file="sql/schema.sql">
+              <span>sql/schema.sql</span><span class="tree-tag">اسکیما</span>
+            </button>
+            <button type="button" class="tree-btn" data-file="markdown/post.md">
+              <span>markdown/post.md</span><span class="tree-tag">مارک‌داون</span>
+            </button>
+          </div>
+          <div class="explorer-pane">
+            <div class="pane-head">
+              <code id="pane-file">manifest.json</code>
+              <span id="pane-desc">مشخصات خروجی و هش SHA-256 تمام فایل‌ها برای اعتبارسنجی پیش از ایمپورت</span>
+            </div>
+            <pre class="code-block"><code id="pane-code">{
+  "format": "postvault-package",
+  "schema_version": "1.0.0",
+  "plugin_version": "1.0.0",
+  "checksum_algo": "sha256",
+  "summary": {
+    "posts_count": 4,
+    "media_copied": 3,
+    "media_deduped": 1,
+    "media_missing": 1,
+    "formats": ["json", "sql", "csv", "html", "markdown", "wxr"]
+  },
+  "files": {
+    "json/posts.json": { "size": 14820, "sha256": "9c4f...e21b" },
+    "sql/data.sql": { "size": 12610, "sha256": "7a1d...0f84" },
+    "media/2026/12/pv-featured-article-1.png": { "size": 2502, "sha256": "3b98...c412" }
+  }
+}</code></pre>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="importer" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-label">03 / CUSTOM PHP IMPORT</span>
+          <h2>سه مرحله تا ثبت تمام مقالات در سایت اختصاصی شما</h2>
+          <p class="section-desc">کیت <span class="ltr mono">importer/</span> داخل هر بسته بکاپ قرار دارد و بدون نیاز به وردپرس یا Composer روی هر پروژه PHP اجرا می‌شود.</p>
+        </div>
+        <div class="steps">
+          <div class="step">
+            <span class="step-num">STEP 01</span>
+            <h3>ممیزی و خروجی از وردپرس</h3>
+            <p>با پیش‌نمایش Dry-Run لیست تصاویر مفقود و حجم تخمینی را ببینید و بسته ZIP را با هش SHA-256 دانلود کنید.</p>
+          </div>
+          <div class="step">
+            <span class="step-num">STEP 02</span>
+            <h3>تایید سلامت و انتقال تصاویر</h3>
+            <p>متد <span class="ltr mono">verifyIntegrity()</span> سلامت فایل‌ها را می‌سنجد و <span class="ltr mono">copyMediaTo()</span> همه تصاویر را در پوشه عمومی جدید کپی می‌کند.</p>
+          </div>
+          <div class="step">
+            <span class="step-num">STEP 03</span>
+            <h3>ثبت در جدول دلخواه خودتان</h3>
+            <p>هم می‌توانید مستقیماً در جداول آماده PDO ایمپورت کنید و هم داخل <span class="ltr mono">eachPost()</span> فیلدها را به ساختار دیتابیس خودتان نگاشت دهید.</p>
+          </div>
+        </div>
+
+        <div class="code-shell">
+          <div class="code-tabs">
+            <div class="code-tab-group">
+              <button type="button" class="code-tab is-active" data-code="cli">خط فرمان (CLI)</button>
+              <button type="button" class="code-tab" data-code="pdo">نگاشت اختصاصی PDO</button>
+              <button type="button" class="code-tab" data-code="verify">بررسی سلامت و کپی رسانه</button>
+            </div>
+            <button type="button" id="copy-code-btn" class="copy-btn">کپی کد</button>
+          </div>
+          <pre class="code-block"><code id="code-viewer">php importer/import-cli.php \
+  --source=postvault-backup.zip \
+  --db-dsn="mysql:host=127.0.0.1;dbname=my_custom_site;charset=utf8mb4" \
+  --db-user=root \
+  --db-pass="" \
+  --media-dest=/var/www/my_site/public/media \
+  --media-url="https://mysite.com/media/"</code></pre>
+        </div>
+      </div>
+    </section>
+
+    <section id="specs" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-label">04 / SPECIFICATIONS</span>
+          <h2>مشخصات فنی افزونه</h2>
+          <p class="section-desc">خلاصه دقیق تمام ماژول‌هایی که در نسخه 1.0.0 پیاده‌سازی و تست شده‌اند.</p>
+        </div>
+        <div class="spec-grid">
+          <div class="spec-item">
+            <h3>منابع کشف رسانه</h3>
+            <p>تصویر شاخص، تگ <span class="ltr mono">&lt;img&gt;</span> (شامل صفت‌های lazy-load)، <span class="ltr mono">srcset</span>، <span class="ltr mono">&lt;picture&gt;</span>، شورت‌کد <span class="ltr mono">[gallery]</span>، بلوک‌های گوتنبرگ، گالری ووکامرس، فیلدهای تصویری ACF، <span class="ltr mono">background-image</span> در CSS و فایل‌های لینک‌شده.</p>
+          </div>
+          <div class="spec-item">
+            <h3>لایه‌های متادیتا</h3>
+            <p>نوشته‌ها، برگه‌ها و پست‌تایپ‌های سفارشی، طبقه‌بندی‌های درختی، اطلاعات عمومی نویسندگان (بدون هش رمز عبور)، دیدگاه‌های تودرتو، متادیتای یکپارچه Yoast SEO و Rank Math، فیلدهای ACF و متادیتای غیرحساس نوشته.</p>
+          </div>
+          <div class="spec-item">
+            <h3>امنیت و ذخیره‌سازی</h3>
+            <p>پوشه محافظت‌شده با <span class="ltr mono">.htaccess</span>، <span class="ltr mono">web.config</span> و <span class="ltr mono">index.php</span>، دانلود جریانی احرازهویت‌شده، بررسی nonce و دسترسی، محافظت <span class="ltr mono">Zip Slip</span>، خنثی‌سازی تزریق فرمول در CSV و فیلتر ضد <span class="ltr mono">SSRF</span> برای تصاویر خارجی.</p>
+          </div>
+          <div class="spec-item">
+            <h3>کارایی و تست‌پذیری</h3>
+            <p>موتور صف دسته‌ای با اندازه دسته قابل تنظیم، پاک‌سازی خودکار پوشه‌های موقت و زمان‌بندی WP-Cron با سیاست نگهداری. دارای ۴۴ تست واحد و ۴۰ تست زنده یکپارچه‌سازی وردپرس با صفر هشدار روی PHP 8.5.12.</p>
+          </div>
+          <div class="spec-item">
+            <h3>بومی‌سازی و کارکرد آفلاین</h3>
+            <p>ترجمه کامل فارسی راست‌به‌چپ (۳۳۴+ رشته در <span class="ltr mono">.po</span>، <span class="ltr mono">.mo</span> و <span class="ltr mono">.l10n.php</span>)، تاریخ شمسی (جلالی)، زبان انگلیسی LTR، فونت محلی Vazirmatn و زیرمجموعه ایزوله RemixIcon بدون هیچ CDN خارجی.</p>
+          </div>
+          <div class="spec-item">
+            <h3>آماده برای مارکت‌پلیس</h3>
+            <p>دارای آداپتورهای ماژولار و شفاف برای API لایسنس راستچین و ژاکت گارد، گزینه عنوان سفارشی (White-label) و اسکریپت ساخت بسته تمیز انتشار (<span class="ltr mono">scripts/build-release.php</span>).</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="faq" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-label">05 / FAQ</span>
+          <h2>سوالات متداول</h2>
+        </div>
+        <div class="faq-list">
+          <details>
+            <summary>آیا برای استفاده از PostVaultImporter در سایت جدید نیاز به وردپرس یا Composer دارم؟</summary>
+            <p>خیر. فایل‌های داخل پوشه <span class="ltr mono">importer/</span> کاملاً مستقل هستند و فقط به PHP 7.4+ و اکستنشن‌های استاندارد <span class="ltr mono">zip</span> و <span class="ltr mono">pdo</span> نیاز دارند.</p>
+          </details>
+          <details>
+            <summary>اگر سایت من چند هزار مقاله و عکس داشته باشد، خطای Timeout می‌دهد؟</summary>
+            <p>خیر. استخراج نوشته‌ها، کپی فایل‌های رسانه و ساخت فایل ZIP همگی به شکل دسته‌ای در چند درخواست AJAX کوتاه انجام می‌شوند و در هر لحظه می‌توانید فرآیند را متوقف و ادامه دهید.</p>
+          </details>
+          <details>
+            <summary>با تصاویر مفقود یا حذف‌شده داخل مقالات چه برخوردی می‌شود؟</summary>
+            <p>فرآیند بکاپ متوقف نمی‌شود. تمام تصاویر مفقود با شناسه مقاله، آدرس اصلی و دلیل خطا در گزارش Dry-Run، فایل <span class="ltr mono">report.html</span> و خروجی CSV ثبت می‌شوند تا سریعاً بررسی شوند.</p>
+          </details>
+          <details>
+            <summary>آیا می‌توانم ساختار دیتابیس سایت اختصاصی خود را نگه دارم؟</summary>
+            <p>بله. می‌توانید به‌جای ایمپورت در جداول پیش‌فرض، از متد <span class="ltr mono">$importer-&gt;eachPost(...)</span> استفاده کنید و عنوان، اسلاگ، متن بازنویسی‌شده، تصویر شاخص، تاریخ و سئو را دقیقاً در ستون‌های جدول خودتان ثبت نمایید.</p>
+          </details>
+          <details>
+            <summary>آیا افزونه درخواستی به CDN یا سرور خارجی ارسال می‌کند؟</summary>
+            <p>خیر. فونت فارسی Vazirmatn و فونت آیکون RemixIcon داخل خود افزونه قرار دارند. دانلود تصاویر خارجی هم به‌صورت پیش‌فرض غیرفعال است و فقط با انتخاب صریح کاربر و عبور از فیلتر ضد SSRF انجام می‌شود.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <section class="colophon">
+    <div class="container colophon-grid">
+      <div>
+        <h2>درباره توسعه‌دهنده</h2>
+        <p>
+          پُست‌والت توسط <strong>شایان نماینده</strong> برای پاسخ به نیاز واقعی مهاجرت بدون دردسر سایت‌های وردپرسی به سیستم‌های اختصاصی PHP طراحی و توسعه داده شده است. عرضه رسمی فارسی برای ژاکت و راستچین آماده شده است.
+        </p>
+        <div class="colophon-links">
+          <a href="https://devshayan.ir" target="_blank" rel="noopener noreferrer">وب‌سایت devshayan.ir</a>
+          <a href="https://github.com/roseshayan/postvault" target="_blank" rel="noopener noreferrer">مخزن گیت‌هاب</a>
+          <a href="https://github.com/roseshayan/postvault/issues" target="_blank" rel="noopener noreferrer">ثبت گزارش یا پیشنهاد</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>ساخته‌شده توسط شایان نماینده · <span class="ltr">PostVault v1.0.0</span></span>
+      <span class="ltr">GPL-2.0-or-later · Vazirmatn OFL · RemixIcon Apache 2.0</span>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,8 +1,19 @@
 {
-    "name": "postvault/postvault-wp",
-    "description": "PostVault - Commercial WordPress content backup and PHP migration plugin.",
+    "name": "roseshayan/postvault",
+    "description": "PostVault - Commercial WordPress content backup and PHP migration plugin by Shayan Namayandeh.",
     "type": "wordpress-plugin",
+    "homepage": "https://postvault.devshayan.ir",
     "license": "GPL-2.0-or-later",
+    "authors": [
+        {
+            "name": "Shayan Namayandeh",
+            "homepage": "https://devshayan.ir"
+        }
+    ],
+    "support": {
+        "source": "https://github.com/roseshayan/postvault",
+        "issues": "https://github.com/roseshayan/postvault/issues"
+    },
     "require": {
         "php": ">=7.4",
         "ext-json": "*",

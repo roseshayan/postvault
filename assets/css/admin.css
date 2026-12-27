@@ -1012,6 +1012,22 @@
   font-size: 12px;
 }
 
+.pv-footer-right {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.pv-footer-link {
+  color: var(--pv-ink-soft);
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.pv-footer-link:hover {
+  color: var(--pv-primary);
+}
+
 .pv-footer i { color: var(--pv-primary); }
 
 /* Modal */
