@@ -5,6 +5,8 @@ return array (
     'ACF Custom Fields' => 'فیلدهای اختصاصی ACF',
     'Actions' => 'عملیات',
     'Activate / Save' => 'فعال‌سازی / ذخیره',
+    'Activate and verify your plugin license key for updates and support.' => 'کلید لایسنس افزونه را برای دریافت به‌روزرسانی و پشتیبانی فعال کنید.',
+    'License Activation' => 'فعال‌سازی لایسنس',
     'Active' => 'فعال',
     'Active Schedules' => 'زمان‌بندی‌های فعال',
     'All Levels' => 'همه سطوح',

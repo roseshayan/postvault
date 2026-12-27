@@ -16,11 +16,15 @@ final class LicenseManager
 
     public function __construct()
     {
-        $this->providers = [
-            'unrestricted' => new NullProvider(),
-            'rightchin'    => new RightchinAdapter(),
-            'zhaket'       => new ZhaketAdapter(),
-        ];
+        if (class_exists(NullProvider::class)) {
+            $this->providers['unrestricted'] = new NullProvider();
+        }
+        if (class_exists(RightchinAdapter::class)) {
+            $this->providers['rightchin'] = new RightchinAdapter();
+        }
+        if (class_exists(ZhaketAdapter::class)) {
+            $this->providers['zhaket'] = new ZhaketAdapter();
+        }
     }
 
     /**
@@ -38,7 +42,17 @@ final class LicenseManager
             ? (string) $settings['license_provider']
             : POSTVAULT_LICENSE_MODE;
 
-        return $this->providers[$key] ?? $this->providers['unrestricted'];
+        if (isset($this->providers[$key])) {
+            return $this->providers[$key];
+        }
+        if (isset($this->providers[POSTVAULT_LICENSE_MODE])) {
+            return $this->providers[POSTVAULT_LICENSE_MODE];
+        }
+        $first = reset($this->providers);
+        if ($first instanceof LicenseProvider) {
+            return $first;
+        }
+        throw new \RuntimeException('No PostVault license provider is registered in this build.');
     }
 
     /**

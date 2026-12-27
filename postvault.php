@@ -31,6 +31,11 @@ define('POSTVAULT_URL', plugin_dir_url(__FILE__));
 define('POSTVAULT_MIN_PHP', '7.4');
 define('POSTVAULT_MIN_WP', '5.8');
 
+if (!defined('POSTVAULT_MARKETPLACE')) {
+    // Build target: 'dev', 'zhaket', or 'rightchin'. Rewritten automatically by scripts/build-release.php.
+    define('POSTVAULT_MARKETPLACE', 'dev');
+}
+
 if (!defined('POSTVAULT_LICENSE_MODE')) {
     // Options: 'unrestricted' (default local/dev), 'rightchin', 'zhaket'.
     define('POSTVAULT_LICENSE_MODE', 'unrestricted');

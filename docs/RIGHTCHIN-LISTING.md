@@ -76,4 +76,6 @@
 
 ## آداپتور لایسنس راستچین
 
+فایل محصول اختصاصی راستچین: `dist/postvault-rightchin-1.0.0.zip` (دارای `POSTVAULT_MARKETPLACE = 'rightchin'` و فقط آداپتور راستچین بدون هیچ اشاره‌ای به ژاکت).
+
 در مسیر `includes/License/class-rightchin-adapter.php`، آداپتور اختصاصی راستچین با فیلتر `postvault_rightchin_verify` پیاده‌سازی شده و بدون دستکاری هسته افزونه، مستقیماً به API لایسنس راستچین متصل می‌شود.

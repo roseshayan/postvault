@@ -66,11 +66,23 @@ defined('ABSPATH') || exit;
     </div>
 
     <div class="pv-stack-col">
+        <?php
+        $license_providers = $plugin->license()->providers();
+        $single_provider = count($license_providers) === 1 ? reset($license_providers) : null;
+        ?>
         <div class="pv-card">
             <div class="pv-card-head">
                 <div>
-                    <h2><i class="ri-key-2-line"></i> <?php esc_html_e('Marketplace License Layer', 'postvault'); ?></h2>
-                    <p><?php esc_html_e('Modular adapters ready for Rightchin (RTL-Theme) and Zhaket Guard APIs.', 'postvault'); ?></p>
+                    <h2><i class="ri-key-2-line"></i> <?php esc_html_e('License Activation', 'postvault'); ?></h2>
+                    <p>
+                        <?php
+                        if ($single_provider) {
+                            echo esc_html($single_provider->label());
+                        } else {
+                            esc_html_e('Activate and verify your plugin license key for updates and support.', 'postvault');
+                        }
+                        ?>
+                    </p>
                 </div>
                 <span id="pv-license-badge" class="pv-badge pv-badge-<?php echo !empty($license['valid']) ? 'success' : 'warning'; ?>">
                     <?php echo esc_html((string) $license['status']); ?>
@@ -78,14 +90,20 @@ defined('ABSPATH') || exit;
             </div>
             <p id="pv-license-msg" class="pv-muted pv-small"><?php echo esc_html((string) $license['message']); ?></p>
             <form id="pv-license-form">
-                <div class="pv-field">
-                    <label for="pv-lic-provider"><?php esc_html_e('License Provider', 'postvault'); ?></label>
-                    <select id="pv-lic-provider" name="license_provider" class="pv-select">
-                        <option value="unrestricted" <?php selected($settings['license_provider'], 'unrestricted'); ?>><?php esc_html_e('Development / Unrestricted', 'postvault'); ?></option>
-                        <option value="rightchin" <?php selected($settings['license_provider'], 'rightchin'); ?>><?php esc_html_e('Rightchin (RTL-Theme) Adapter', 'postvault'); ?></option>
-                        <option value="zhaket" <?php selected($settings['license_provider'], 'zhaket'); ?>><?php esc_html_e('Zhaket Guard Adapter', 'postvault'); ?></option>
-                    </select>
-                </div>
+                <?php if ($single_provider) : ?>
+                    <input type="hidden" id="pv-lic-provider" name="license_provider" value="<?php echo esc_attr($single_provider->id()); ?>">
+                <?php else : ?>
+                    <div class="pv-field">
+                        <label for="pv-lic-provider"><?php esc_html_e('License Provider', 'postvault'); ?></label>
+                        <select id="pv-lic-provider" name="license_provider" class="pv-select">
+                            <?php foreach ($license_providers as $pid => $pobj) : ?>
+                                <option value="<?php echo esc_attr((string) $pid); ?>" <?php selected($settings['license_provider'], $pid); ?>>
+                                    <?php echo esc_html($pobj->label()); ?>
+                                </option>
+                            <?php endforeach; ?>
+                        </select>
+                    </div>
+                <?php endif; ?>
                 <div class="pv-field">
                     <label for="pv-lic-key"><?php esc_html_e('License Key / Token', 'postvault'); ?></label>
                     <input type="text" id="pv-lic-key" name="license_key" class="pv-input pv-ltr-input" value="<?php echo esc_attr((string) $settings['license_key']); ?>" placeholder="XXXX-XXXX-XXXX-XXXX">

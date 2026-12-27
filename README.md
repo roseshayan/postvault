@@ -115,8 +115,10 @@ php tests/test-wp-integration.php /path/to/wp-load.php
 # Recompile .po translations into .mo and WP 6.5+ .l10n.php
 php scripts/compile-translations.php
 
-# Build clean marketplace ZIP in dist/postvault-1.0.0.zip
+# Build isolated marketplace ZIPs (dist/postvault-zhaket-1.0.0.zip & dist/postvault-rightchin-1.0.0.zip)
 php scripts/build-release.php
+php scripts/build-release.php --target=zhaket
+php scripts/build-release.php --target=rightchin
 ```
 
 ---

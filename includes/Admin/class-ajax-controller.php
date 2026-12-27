@@ -222,9 +222,13 @@ final class AjaxController
         if (!in_array($locale, ['auto', 'fa_IR', 'en_US'], true)) {
             $locale = 'auto';
         }
-        $provider = isset($_POST['license_provider']) ? sanitize_key((string) $_POST['license_provider']) : 'unrestricted';
-        if (!in_array($provider, ['unrestricted', 'rightchin', 'zhaket'], true)) {
-            $provider = 'unrestricted';
+        $available_providers = array_keys($this->plugin->license()->providers());
+        $default_provider = in_array(POSTVAULT_LICENSE_MODE, $available_providers, true)
+            ? POSTVAULT_LICENSE_MODE
+            : ($available_providers[0] ?? 'unrestricted');
+        $provider = isset($_POST['license_provider']) ? sanitize_key((string) $_POST['license_provider']) : $default_provider;
+        if (!in_array($provider, $available_providers, true)) {
+            $provider = $default_provider;
         }
 
         $updated = [
@@ -249,12 +253,16 @@ final class AjaxController
     public function handle_activate_license(): void
     {
         Security::verify_ajax();
-        $provider_key = isset($_POST['license_provider']) ? sanitize_key((string) $_POST['license_provider']) : 'unrestricted';
+        $available_providers = array_keys($this->plugin->license()->providers());
+        $default_provider = in_array(POSTVAULT_LICENSE_MODE, $available_providers, true)
+            ? POSTVAULT_LICENSE_MODE
+            : ($available_providers[0] ?? 'unrestricted');
+        $provider_key = isset($_POST['license_provider']) ? sanitize_key((string) $_POST['license_provider']) : $default_provider;
         $license_key = isset($_POST['license_key']) ? sanitize_text_field((string) wp_unslash($_POST['license_key'])) : '';
         $api_url = isset($_POST['license_api_url']) ? esc_url_raw((string) wp_unslash($_POST['license_api_url'])) : '';
 
         $settings = wp_parse_args((array) get_option('postvault_settings', []), Installer::default_settings());
-        $settings['license_provider'] = in_array($provider_key, ['unrestricted', 'rightchin', 'zhaket'], true) ? $provider_key : 'unrestricted';
+        $settings['license_provider'] = in_array($provider_key, $available_providers, true) ? $provider_key : $default_provider;
         $settings['license_key'] = $license_key;
         $settings['license_api_url'] = $api_url;
         update_option('postvault_settings', $settings);

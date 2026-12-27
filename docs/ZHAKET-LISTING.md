@@ -150,4 +150,4 @@ php importer/import-cli.php --source=postvault-backup.zip --db-dsn="mysql:host=1
 - [x] کاور ویدئو `1280x720`: `marketplace/zhaket/video-cover-1280x720.png`
 - [x] ویدئو معرفی محصول (حدود ۷۵ ثانیه MP4): `marketplace/zhaket/postvault-intro-video.mp4`
 - [x] گالری محصول (۵ تصویر): `marketplace/zhaket/gallery/`
-- [x] فایل محصول: `dist/postvault-1.0.0.zip`
+- [x] فایل محصول اختصاصی ژاکت: `dist/postvault-zhaket-1.0.0.zip`

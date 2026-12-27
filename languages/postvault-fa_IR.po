@@ -19,6 +19,12 @@ msgstr "عملیات"
 msgid "Activate / Save"
 msgstr "فعال‌سازی / ذخیره"
 
+msgid "Activate and verify your plugin license key for updates and support."
+msgstr "کلید لایسنس افزونه را برای دریافت به‌روزرسانی و پشتیبانی فعال کنید."
+
+msgid "License Activation"
+msgstr "فعال‌سازی لایسنس"
+
 msgid "Active"
 msgstr "فعال"
 

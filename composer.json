@@ -28,6 +28,8 @@
     "scripts": {
         "test:unit": "php tests/test-unit.php",
         "build:mo": "php scripts/compile-translations.php",
-        "build:release": "php scripts/build-release.php"
+        "build:release": "php scripts/build-release.php",
+        "build:zhaket": "php scripts/build-release.php --target=zhaket",
+        "build:rightchin": "php scripts/build-release.php --target=rightchin"
     }
 }
