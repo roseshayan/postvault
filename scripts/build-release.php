@@ -240,6 +240,56 @@ foreach ($targets as $target) {
 
     $zip->close();
 
+    // For Zhaket, wrap the clean WP-installable plugin ZIP inside Zhaket's required folder layout:
+    //   1- Plugins/postvault-{version}.zip
+    //   2- Documentation/Documentation.pdf
+    //   Help.pdf
+    if ($target === 'zhaket') {
+        $leaks = verifyNoLeaks($zipPath, $cfg['forbidden']);
+        if (!empty($leaks)) {
+            fwrite(STDERR, "[FAIL] {$zipName} (inner plugin): leaked forbidden term(s):\n  - " . implode("\n  - ", $leaks) . "\n");
+            $exitCode = 1;
+            continue;
+        }
+
+        $innerTmp = $distDir . "/.tmp-postvault-{$version}.zip";
+        rename($zipPath, $innerTmp);
+
+        $outer = new ZipArchive();
+        if ($outer->open($zipPath, ZipArchive::CREATE | ZipArchive::OVERWRITE) !== true) {
+            @unlink($innerTmp);
+            fwrite(STDERR, "Failed to create outer Zhaket package {$zipName}.\n");
+            exit(1);
+        }
+
+        $outer->addFile($innerTmp, "1- Plugins/postvault-{$version}.zip");
+
+        $helpPdf = $root . '/marketplace/zhaket/Help.pdf';
+        if (is_file($helpPdf)) {
+            $outer->addFile($helpPdf, 'Help.pdf');
+        } else {
+            fwrite(STDERR, "[WARN] Help.pdf missing at marketplace/zhaket/Help.pdf\n");
+        }
+
+        $docPdf = $root . '/marketplace/zhaket/Documentation.pdf';
+        if (is_file($docPdf)) {
+            $outer->addFile($docPdf, '2- Documentation/Documentation.pdf');
+        }
+
+        $outer->close();
+        @unlink($innerTmp);
+
+        $size = number_format((int) filesize($zipPath));
+        echo sprintf(
+            "[OK] Built Zhaket package %s (1- Plugins/postvault-%s.zip + 2- Documentation/Documentation.pdf + Help.pdf, %d inner files, %s bytes, 0 leaks)\n",
+            $zipName,
+            $version,
+            $count,
+            $size
+        );
+        continue;
+    }
+
     // Automated competitor-mention leak verification inside the built archive
     $leaks = verifyNoLeaks($zipPath, $cfg['forbidden']);
     $size = number_format((int) filesize($zipPath));
