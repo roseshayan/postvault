@@ -1,0 +1,22 @@
+{
+    "name": "postvault/postvault-wp",
+    "description": "PostVault - Commercial WordPress content backup and PHP migration plugin.",
+    "type": "wordpress-plugin",
+    "license": "GPL-2.0-or-later",
+    "require": {
+        "php": ">=7.4",
+        "ext-json": "*",
+        "ext-zip": "*",
+        "ext-dom": "*"
+    },
+    "autoload": {
+        "psr-4": {
+            "PostVault\\": "includes/"
+        }
+    },
+    "scripts": {
+        "test:unit": "php tests/test-unit.php",
+        "build:mo": "php scripts/compile-translations.php",
+        "build:release": "php scripts/build-release.php"
+    }
+}

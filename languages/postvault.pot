@@ -1,0 +1,995 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: PostVault 1.0.0\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Domain: postvault\n"
+
+msgid "ACF Custom Fields"
+msgstr ""
+
+msgid "Actions"
+msgstr ""
+
+msgid "Activate / Save"
+msgstr ""
+
+msgid "Active"
+msgstr ""
+
+msgid "Active Schedules"
+msgstr ""
+
+msgid "All Levels"
+msgstr ""
+
+msgid "All Post Meta"
+msgstr ""
+
+msgid "Also export individual JSON file per article"
+msgstr ""
+
+msgid "Archive"
+msgstr ""
+
+msgid "Archive Disk Usage"
+msgstr ""
+
+msgid "Archive ZIP file is missing from disk."
+msgstr ""
+
+msgid "Archive could not be deleted."
+msgstr ""
+
+msgid "Archive file missing on server."
+msgstr ""
+
+msgid "Archive not found."
+msgstr ""
+
+msgid "Archives"
+msgstr ""
+
+msgid "At least 500 MB recommended"
+msgstr ""
+
+msgid "Attach your Rightchin Guard API URL or hook into \"postvault_rightchin_verify\"."
+msgstr ""
+
+msgid "Attach your Zhaket Guard API URL or hook into \"postvault_zhaket_verify\"."
+msgstr ""
+
+msgid "Audit content first with Dry-Run or start the resumable batch export immediately."
+msgstr ""
+
+msgid "Authors Filter"
+msgstr ""
+
+msgid "Authors Profile"
+msgstr ""
+
+msgid "Auto (Match WordPress)"
+msgstr ""
+
+msgid "Automate recurring exports with retention pruning and optional email notifications."
+msgstr ""
+
+msgid "Automated Backup"
+msgstr ""
+
+msgid "Avoids duplicate binaries and verifies every archived file."
+msgstr ""
+
+msgid "Backup"
+msgstr ""
+
+msgid "Backup Archives Manager"
+msgstr ""
+
+msgid "Backup Label (optional)"
+msgstr ""
+
+msgid "Backup Storage Writable"
+msgstr ""
+
+msgid "Backup archive is ready for download."
+msgstr ""
+
+msgid "Backup archive not found."
+msgstr ""
+
+msgid "Backup completed successfully."
+msgstr ""
+
+msgid "Backup completed: %s"
+msgstr ""
+
+msgid "Batch AJAX queue prevents timeouts"
+msgstr ""
+
+msgid "Blocked external media URL (%s): %s"
+msgstr ""
+
+msgid "Bundle media files inside archive media/ directory"
+msgstr ""
+
+msgid "By Post Slug (media/post-slug/)"
+msgstr ""
+
+msgid "CLI Quick Import"
+msgstr ""
+
+msgid "CSS Background Images"
+msgstr ""
+
+msgid "Cancel"
+msgstr ""
+
+msgid "Categories Filter"
+msgstr ""
+
+msgid "Categories, tags & custom taxonomies with hierarchy"
+msgstr ""
+
+msgid "Choose every metadata layer to attach to exported articles."
+msgstr ""
+
+msgid "Chunked processing minimizes memory usage"
+msgstr ""
+
+msgid "Clean Temporary Workspaces"
+msgstr ""
+
+msgid "Cleaned up %d stale temporary workspace(s)."
+msgstr ""
+
+msgid "Clear"
+msgstr ""
+
+msgid "Clear License"
+msgstr ""
+
+msgid "Clear selected log entries?"
+msgstr ""
+
+msgid "Close"
+msgstr ""
+
+msgid "Collecting and deduplicating media files..."
+msgstr ""
+
+msgid "Comments (Threaded)"
+msgstr ""
+
+msgid "Commercial WordPress content backup & custom PHP migration engine"
+msgstr ""
+
+msgid "Completed Archives"
+msgstr ""
+
+msgid "Configure a server cron pointing to wp-cron.php"
+msgstr ""
+
+msgid "Configure your Rightchin verification endpoint and license key to activate."
+msgstr ""
+
+msgid "Configure your Zhaket Guard token/endpoint and license key to activate."
+msgstr ""
+
+msgid "Content Scope & Filters"
+msgstr ""
+
+msgid "Control language, Jalali dates, batch defaults, white-label title, and uninstall behavior."
+msgstr ""
+
+msgid "Copied to clipboard."
+msgstr ""
+
+msgid "Copy"
+msgstr ""
+
+msgid "Could not open archive stream."
+msgstr ""
+
+msgid "Create Scheduled Backup"
+msgstr ""
+
+msgid "Created"
+msgstr ""
+
+msgid "Custom PHP Site Integration"
+msgstr ""
+
+msgid "Custom fields excluding internal WP locks"
+msgstr ""
+
+msgid "DOM & XML Extensions"
+msgstr ""
+
+msgid "Daily"
+msgstr ""
+
+msgid "Daily Full Article Backup"
+msgstr ""
+
+msgid "Dashboard"
+msgstr ""
+
+msgid "Default Media Batch"
+msgstr ""
+
+msgid "Default Post Batch"
+msgstr ""
+
+msgid "Delete Archive"
+msgstr ""
+
+msgid "Delete Data on Uninstall"
+msgstr ""
+
+msgid "Delete Schedule"
+msgstr ""
+
+msgid "Delete this backup archive permanently?"
+msgstr ""
+
+msgid "Delete this scheduled backup profile?"
+msgstr ""
+
+msgid "Deleted backup archive #%d (%s)."
+msgstr ""
+
+msgid "Details"
+msgstr ""
+
+msgid "Development / Unrestricted"
+msgstr ""
+
+msgid "Development / Unrestricted Mode"
+msgstr ""
+
+msgid "Disabled"
+msgstr ""
+
+msgid "Download"
+msgstr ""
+
+msgid "Download External Images"
+msgstr ""
+
+msgid "Download ZIP"
+msgstr ""
+
+msgid "Download missing media CSV"
+msgstr ""
+
+msgid "Draft"
+msgstr ""
+
+msgid "Dry-Run Preview & Audit"
+msgstr ""
+
+msgid "Dry-run audit completed."
+msgstr ""
+
+msgid "Enable Media Extraction"
+msgstr ""
+
+msgid "Enable this schedule immediately"
+msgstr ""
+
+msgid "Enabled"
+msgstr ""
+
+msgid "English (LTR)"
+msgstr ""
+
+msgid "Ensures safe UTF-8 handling for Persian content"
+msgstr ""
+
+msgid "Error"
+msgstr ""
+
+msgid "Exact Referenced Files"
+msgstr ""
+
+msgid "Excel UTF-8 BOM sheets"
+msgstr ""
+
+msgid "Execution Logs"
+msgstr ""
+
+msgid "Export Formats & Performance"
+msgstr ""
+
+msgid "Export Package Structure"
+msgstr ""
+
+msgid "Export failed. Check logs for details."
+msgstr ""
+
+msgid "Export post comments with parent reply tree"
+msgstr ""
+
+msgid "Exported Media Files"
+msgstr ""
+
+msgid "Extract anchor href links pointing to media files"
+msgstr ""
+
+msgid "Extract featured images, inline content images, galleries, srcset variants, and CSS backgrounds."
+msgstr ""
+
+msgid "Extracted %d posts and queued %d unique media items."
+msgstr ""
+
+msgid "Extracting articles and metadata..."
+msgstr ""
+
+msgid "Extracts featured, inline, srcset, gallery & CSS background images."
+msgstr ""
+
+msgid "Featured Images"
+msgstr ""
+
+msgid "Featured, inline, gallery & srcset images"
+msgstr ""
+
+msgid "Filter"
+msgstr ""
+
+msgid "Finalized export files (%d files ready to zip)."
+msgstr ""
+
+msgid "Flat (media/filename.ext)"
+msgstr ""
+
+msgid "Folder Organization"
+msgstr ""
+
+msgid "Free Disk Space"
+msgstr ""
+
+msgid "Free disk space by cleaning orphaned staging workspaces."
+msgstr ""
+
+msgid "Frequency"
+msgstr ""
+
+msgid "From Date (Gregorian)"
+msgstr ""
+
+msgid "Galleries & Gutenberg Blocks"
+msgstr ""
+
+msgid "General Settings"
+msgstr ""
+
+msgid "Generating JSON, SQL, CSV, Markdown and manifest..."
+msgstr ""
+
+msgid "Hourly"
+msgstr ""
+
+msgid "Import SDK"
+msgstr ""
+
+msgid "In-Content Images"
+msgstr ""
+
+msgid "Include Author Emails"
+msgstr ""
+
+msgid "Include responsive image URLs from srcset"
+msgstr ""
+
+msgid "Include standalone PHP Importer SDK inside archive"
+msgstr ""
+
+msgid "Included Data Layers"
+msgstr ""
+
+msgid "Info"
+msgstr ""
+
+msgid "Initializing export job..."
+msgstr ""
+
+msgid "Inline background-image: url(...) references"
+msgstr ""
+
+msgid "Inspect Report"
+msgstr ""
+
+msgid "Integrity check failed for archive #%d."
+msgstr ""
+
+msgid "Integrity check failed!"
+msgstr ""
+
+msgid "Integrity verified for archive #%d (%d files)."
+msgstr ""
+
+msgid "Integrity verified: all files match SHA-256 checksums."
+msgstr ""
+
+msgid "Interface Language"
+msgstr ""
+
+msgid "Invalid job ID."
+msgstr ""
+
+msgid "JSON, SQL, CSV, HTML, Markdown, WXR & PHP Importer SDK."
+msgstr ""
+
+msgid "Jalali (Solar Hijri) Dates"
+msgstr ""
+
+msgid "Job"
+msgstr ""
+
+msgid "Job #%d failed: %s"
+msgstr ""
+
+msgid "Job #%d was cancelled by user."
+msgstr ""
+
+msgid "Job cancelled."
+msgstr ""
+
+msgid "Job not found."
+msgstr ""
+
+msgid "Job paused."
+msgstr ""
+
+msgid "Job resumed."
+msgstr ""
+
+msgid "Keep Last N Archives"
+msgstr ""
+
+msgid "Keep Original HTML"
+msgstr ""
+
+msgid "Keyword Filter"
+msgstr ""
+
+msgid "Label / Filename"
+msgstr ""
+
+msgid "Level"
+msgstr ""
+
+msgid "License Key / Token"
+msgstr ""
+
+msgid "License Provider"
+msgstr ""
+
+msgid "License Required"
+msgstr ""
+
+msgid "License activated."
+msgstr ""
+
+msgid "License verification failed."
+msgstr ""
+
+msgid "Linked Files (PDF/Images)"
+msgstr ""
+
+msgid "Local file not found on disk"
+msgstr ""
+
+msgid "Logs"
+msgstr ""
+
+msgid "Maintenance Tools"
+msgstr ""
+
+msgid "Manual temp cleanup removed %d directory(s)."
+msgstr ""
+
+msgid "Map exported WordPress articles cleanly into your own custom PHP tables."
+msgstr ""
+
+msgid "Marketplace License Layer"
+msgstr ""
+
+msgid "Max Age (days, 0 = off)"
+msgstr ""
+
+msgid "Max Execution Time"
+msgstr ""
+
+msgid "Media"
+msgstr ""
+
+msgid "Media / Missing"
+msgstr ""
+
+msgid "Media Batch Size"
+msgstr ""
+
+msgid "Media Extraction & URL Rewriting"
+msgstr ""
+
+msgid "Media complete: %d copied, %d deduped, %d missing, %d skipped."
+msgstr ""
+
+msgid "Message"
+msgstr ""
+
+msgid "Metadata & SHA-256 checksums for every file"
+msgstr ""
+
+msgid "Missing"
+msgstr ""
+
+msgid "Missing local media file: %s"
+msgstr ""
+
+msgid "Modular adapters ready for Rightchin (RTL-Theme) and Zhaket Guard APIs."
+msgstr ""
+
+msgid "Monthly"
+msgstr ""
+
+msgid "Multi-Format Bundle"
+msgstr ""
+
+msgid "Multibyte String (mbstring)"
+msgstr ""
+
+msgid "MySQL utf8mb4 schema + data"
+msgstr ""
+
+msgid "Name"
+msgstr ""
+
+msgid "New Backup"
+msgstr ""
+
+msgid "New Export"
+msgstr ""
+
+msgid "Next Run"
+msgstr ""
+
+msgid "No automated backup schedules configured yet."
+msgstr ""
+
+msgid "No backup archives created yet. Run your first export to prepare your custom PHP migration package."
+msgstr ""
+
+msgid "No backup archives found yet."
+msgstr ""
+
+msgid "No log entries recorded yet."
+msgstr ""
+
+msgid "No missing media issues detected."
+msgstr ""
+
+msgid "Normalized Yoast SEO & Rank Math meta tags"
+msgstr ""
+
+msgid "Not Writable"
+msgstr ""
+
+msgid "Notification Email"
+msgstr ""
+
+msgid "Once Monthly (PostVault)"
+msgstr ""
+
+msgid "Once Weekly (PostVault)"
+msgstr ""
+
+msgid "Open PostVault"
+msgstr ""
+
+msgid "Optional keyword..."
+msgstr ""
+
+msgid "Optional user_email field inside authors export"
+msgstr ""
+
+msgid "PHP Importer"
+msgstr ""
+
+msgid "PHP Memory Limit"
+msgstr ""
+
+msgid "PHP Version"
+msgstr ""
+
+msgid "Packaging ZIP archive..."
+msgstr ""
+
+msgid "Pause"
+msgstr ""
+
+msgid "Paused"
+msgstr ""
+
+msgid "Pending Review"
+msgstr ""
+
+msgid "Permission denied."
+msgstr ""
+
+msgid "Persian (RTL)"
+msgstr ""
+
+msgid "Please enter a valid Rightchin license key."
+msgstr ""
+
+msgid "Please enter a valid Zhaket license token."
+msgstr ""
+
+msgid "Post Statuses"
+msgstr ""
+
+msgid "Post Types"
+msgstr ""
+
+msgid "Post thumbnails & metadata"
+msgstr ""
+
+msgid "PostVault"
+msgstr ""
+
+msgid "PostVault requires PHP %1$s or higher. Your server is running PHP %2$s."
+msgstr ""
+
+msgid "PostVault sections"
+msgstr ""
+
+msgid "Posts"
+msgstr ""
+
+msgid "Posts Batch Size"
+msgstr ""
+
+msgid "Prefer Full Original Image"
+msgstr ""
+
+msgid "Preparing..."
+msgstr ""
+
+msgid "Preserve content_raw alongside rewritten content"
+msgstr ""
+
+msgid "Preview sampled first batch of matching items for speed."
+msgstr ""
+
+msgid "Private"
+msgstr ""
+
+msgid "Protected local backup storage with SHA-256 integrity verification."
+msgstr ""
+
+msgid "Public author info (no password hashes)"
+msgstr ""
+
+msgid "Published"
+msgstr ""
+
+msgid "Quickly inspect or download your latest migration packages."
+msgstr ""
+
+msgid "Ready"
+msgstr ""
+
+msgid "Ready for automated backups"
+msgstr ""
+
+msgid "Recent Backup Archives"
+msgstr ""
+
+msgid "Recommended: PHP 8.0 or higher"
+msgstr ""
+
+msgid "Remove database tables, options & backup archives if plugin is deleted"
+msgstr ""
+
+msgid "Report not found inside archive."
+msgstr ""
+
+msgid "Request failed. Please try again."
+msgstr ""
+
+msgid "Requested file not found or unreadable."
+msgstr ""
+
+msgid "Required to build export ZIP packages"
+msgstr ""
+
+msgid "Resolution Mode"
+msgstr ""
+
+msgid "Resume"
+msgstr ""
+
+msgid "Resume Job"
+msgstr ""
+
+msgid "Retention"
+msgstr ""
+
+msgid "Retention policy pruned %d old backup archive(s)."
+msgstr ""
+
+msgid "Rewrite image URLs inside exported HTML, srcset, CSS, and Markdown to match Target Media Base"
+msgstr ""
+
+msgid "Rightchin (RTL-Theme) Adapter"
+msgstr ""
+
+msgid "Rightchin (RTL-Theme) License API"
+msgstr ""
+
+msgid "Rightchin license cleared from this site."
+msgstr ""
+
+msgid "Rightchin license is active."
+msgstr ""
+
+msgid "Run Migration Export"
+msgstr ""
+
+msgid "Run Now"
+msgstr ""
+
+msgid "Run directly from your server terminal with zero WordPress or Composer dependencies."
+msgstr ""
+
+msgid "Running in unrestricted mode. Switch provider to Rightchin or Zhaket when publishing to a marketplace."
+msgstr ""
+
+msgid "SEO Metadata"
+msgstr ""
+
+msgid "SHA-256 Deduplication"
+msgstr ""
+
+msgid "SQL Table Prefix"
+msgstr ""
+
+msgid "SSRF-protected remote image fetcher"
+msgstr ""
+
+msgid "Save Schedule"
+msgstr ""
+
+msgid "Save Settings"
+msgstr ""
+
+msgid "Saved schedule #%d (%s)."
+msgstr ""
+
+msgid "Scan complete: %d matching items queued."
+msgstr ""
+
+msgid "Scanning content and auditing media..."
+msgstr ""
+
+msgid "Scanning matching posts..."
+msgstr ""
+
+msgid "Schedule Name"
+msgstr ""
+
+msgid "Schedule not found."
+msgstr ""
+
+msgid "Scheduled"
+msgstr ""
+
+msgid "Scheduled Backup"
+msgstr ""
+
+msgid "Scheduled backups reuse the export configuration selected in the New Export tab."
+msgstr ""
+
+msgid "Schedules"
+msgstr ""
+
+msgid "Search archives..."
+msgstr ""
+
+msgid "Search logs..."
+msgstr ""
+
+msgid "Security token expired or invalid. Please reload the page."
+msgstr ""
+
+msgid "Select one or more output profiles to bundle inside the ZIP package."
+msgstr ""
+
+msgid "Select which post types, statuses, and filters to include in this migration package."
+msgstr ""
+
+msgid "Server capabilities verified for safe chunked backup processing."
+msgstr ""
+
+msgid "Settings"
+msgstr ""
+
+msgid "Settings saved successfully."
+msgstr ""
+
+msgid "Show Persian Jalali dates inside tables and reports"
+msgstr ""
+
+msgid "Site Content Items"
+msgstr ""
+
+msgid "Size"
+msgstr ""
+
+msgid "Smart Media Rewrite"
+msgstr ""
+
+msgid "Source"
+msgstr ""
+
+msgid "Srcset Responsive Variants"
+msgstr ""
+
+msgid "Standalone article pages"
+msgstr ""
+
+msgid "Standalone articles & YAML frontmatter .md files"
+msgstr ""
+
+msgid "Start Export Package"
+msgstr ""
+
+msgid "Start First Backup"
+msgstr ""
+
+msgid "Started export job #%d (%s)"
+msgstr ""
+
+msgid "Status"
+msgstr ""
+
+msgid "Structured + schema"
+msgstr ""
+
+msgid "Structured ACF fields & ACF image/gallery assets"
+msgstr ""
+
+msgid "Success"
+msgstr ""
+
+msgid "System Health & Readiness"
+msgstr ""
+
+msgid "Target Media Base URL / Path"
+msgstr ""
+
+msgid "Taxonomies"
+msgstr ""
+
+msgid "Temp Cleanup (hours)"
+msgstr ""
+
+msgid "Timestamp"
+msgstr ""
+
+msgid "To Date (Gregorian)"
+msgstr ""
+
+msgid "Track export jobs, media warnings, integrity checks, and scheduler runs."
+msgstr ""
+
+msgid "Trigger a manual run or remove existing schedules."
+msgstr ""
+
+msgid "Twice Daily"
+msgstr ""
+
+msgid "Unknown"
+msgstr ""
+
+msgid "Unlimited"
+msgstr ""
+
+msgid "Unrestricted mode does not require license deactivation."
+msgstr ""
+
+msgid "Updated plugin settings."
+msgstr ""
+
+msgid "Used for HTML parsing and WXR XML output"
+msgstr ""
+
+msgid "Verification API Endpoint (optional)"
+msgstr ""
+
+msgid "Verify SHA-256 Integrity"
+msgstr ""
+
+msgid "Verify SHA-256 integrity, inspect export reports, download ZIP bundles, or remove old backups."
+msgstr ""
+
+msgid "Verifying SHA-256 checksums..."
+msgstr ""
+
+msgid "View All"
+msgstr ""
+
+msgid "Visual summary & missing images report"
+msgstr ""
+
+msgid "WP-Cron Scheduler"
+msgstr ""
+
+msgid "Warning"
+msgstr ""
+
+msgid "Weekly"
+msgstr ""
+
+msgid "White-Label Title (optional)"
+msgstr ""
+
+msgid "WordPress import format"
+msgstr ""
+
+msgid "Writable"
+msgstr ""
+
+msgid "YAML frontmatter .md"
+msgstr ""
+
+msgid "Year / Month (media/YYYY/MM/)"
+msgstr ""
+
+msgid "You do not have permission to access this page."
+msgstr ""
+
+msgid "You do not have permission to perform this action."
+msgstr ""
+
+msgid "You have an incomplete or paused export job ready to resume."
+msgstr ""
+
+msgid "Zhaket Guard Adapter"
+msgstr ""
+
+msgid "Zhaket Guard License API"
+msgstr ""
+
+msgid "Zhaket license activated."
+msgstr ""
+
+msgid "Zhaket license cleared from this site."
+msgstr ""
+
+msgid "Zhaket license is active."
+msgstr ""
+
+msgid "Zhaket license validation failed."
+msgstr ""
+
+msgid "ZipArchive Extension"
+msgstr ""
+
+msgid "[gallery] shortcode, core/gallery, cover & WC gallery"
+msgstr ""
+
+msgid "e.g. Pre-migration full blog backup"
+msgstr ""
+
+msgid "missing"
+msgstr ""
+
+msgid "src, data-src, data-lazy-src & picture tags"
+msgstr ""
+

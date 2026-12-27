@@ -1,0 +1,1010 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: PostVault 1.0.0\n"
+"POT-Creation-Date: 2026-12-27 12:00+0000\n"
+"PO-Revision-Date: 2026-12-27 12:00+0330\n"
+"Language-Team: PostVault Studio\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: fa_IR\n"
+"Plural-Forms: nplurals=2; plural=(n==0 || n==1);\n"
+
+msgid "ACF Custom Fields"
+msgstr "فیلدهای اختصاصی ACF"
+
+msgid "Actions"
+msgstr "عملیات"
+
+msgid "Activate / Save"
+msgstr "فعال‌سازی / ذخیره"
+
+msgid "Active"
+msgstr "فعال"
+
+msgid "Active Schedules"
+msgstr "زمان‌بندی‌های فعال"
+
+msgid "All Levels"
+msgstr "همه سطوح"
+
+msgid "All Post Meta"
+msgstr "همه متادیتای نوشته"
+
+msgid "Also export individual JSON file per article"
+msgstr "خروجی فایل JSON جداگانه برای هر مقاله"
+
+msgid "Archive"
+msgstr "آرشیو"
+
+msgid "Archive Disk Usage"
+msgstr "فضای مصرفی آرشیو"
+
+msgid "Archive ZIP file is missing from disk."
+msgstr "فایل ZIP آرشیو روی دیسک یافت نشد."
+
+msgid "Archive could not be deleted."
+msgstr "حذف آرشیو انجام نشد."
+
+msgid "Archive file missing on server."
+msgstr "فایل آرشیو روی سرور موجود نیست."
+
+msgid "Archive not found."
+msgstr "آرشیو پیدا نشد."
+
+msgid "Archives"
+msgstr "آرشیو بکاپ‌ها"
+
+msgid "At least 500 MB recommended"
+msgstr "حداقل ۵۰۰ مگابایت فضا توصیه می‌شود"
+
+msgid "Attach your Rightchin Guard API URL or hook into \"postvault_rightchin_verify\"."
+msgstr "آدرس API راستچین گارد را وارد کنید یا به هوک \"postvault_rightchin_verify\" متصل شوید."
+
+msgid "Attach your Zhaket Guard API URL or hook into \"postvault_zhaket_verify\"."
+msgstr "آدرس API ژاکت گارد را وارد کنید یا به هوک \"postvault_zhaket_verify\" متصل شوید."
+
+msgid "Audit content first with Dry-Run or start the resumable batch export immediately."
+msgstr "ابتدا با پیش‌نمایش Dry-Run محتوا را بررسی کنید یا بلافاصله بکاپ دسته‌ای را آغاز نمایید."
+
+msgid "Authors Filter"
+msgstr "فیلتر نویسندگان"
+
+msgid "Authors Profile"
+msgstr "اطلاعات نویسندگان"
+
+msgid "Auto (Match WordPress)"
+msgstr "خودکار (هماهنگ با وردپرس)"
+
+msgid "Automate recurring exports with retention pruning and optional email notifications."
+msgstr "بکاپ‌گیری خودکار دوره‌ای همراه با پاک‌سازی آرشیوهای قدیمی و اعلان ایمیلی."
+
+msgid "Automated Backup"
+msgstr "بکاپ خودکار"
+
+msgid "Avoids duplicate binaries and verifies every archived file."
+msgstr "از ذخیره فایل‌های تکراری جلوگیری کرده و سلامت تمام فایل‌ها را اعتبارسنجی می‌کند."
+
+msgid "Backup"
+msgstr "بکاپ"
+
+msgid "Backup Archives Manager"
+msgstr "مدیریت آرشیو بکاپ‌ها"
+
+msgid "Backup Label (optional)"
+msgstr "عنوان بکاپ (اختیاری)"
+
+msgid "Backup Storage Writable"
+msgstr "قابلیت نوشتن در پوشه بکاپ"
+
+msgid "Backup archive is ready for download."
+msgstr "بسته بکاپ آماده دانلود است."
+
+msgid "Backup archive not found."
+msgstr "بسته بکاپ پیدا نشد."
+
+msgid "Backup completed successfully."
+msgstr "بکاپ‌گیری با موفقیت تکمیل شد."
+
+msgid "Backup completed: %s"
+msgstr "بکاپ تکمیل شد: %s"
+
+msgid "Batch AJAX queue prevents timeouts"
+msgstr "صف دسته‌ای AJAX مانع از بروز خطای Timeout می‌شود"
+
+msgid "Blocked external media URL (%s): %s"
+msgstr "آدرس تصویر خارجی مسدود شد (%s): %s"
+
+msgid "Bundle media files inside archive media/ directory"
+msgstr "قرار دادن فایل‌های رسانه داخل پوشه media/ بسته"
+
+msgid "By Post Slug (media/post-slug/)"
+msgstr "بر اساس نامک مقاله (media/post-slug/)"
+
+msgid "CLI Quick Import"
+msgstr "ایمپورت سریع از خط فرمان (CLI)"
+
+msgid "CSS Background Images"
+msgstr "تصاویر پس‌زمینه CSS"
+
+msgid "Cancel"
+msgstr "لغو"
+
+msgid "Cancelled"
+msgstr "لغو‌شده"
+
+msgid "Categories Filter"
+msgstr "فیلتر دسته‌بندی‌ها"
+
+msgid "Completed"
+msgstr "تکمیل‌شده"
+
+msgid "Failed"
+msgstr "ناموفق"
+
+msgid "Running"
+msgstr "در حال اجرا"
+
+msgid "Categories, tags & custom taxonomies with hierarchy"
+msgstr "دسته‌بندی‌ها، برچسب‌ها و طبقه‌بندی‌های سفارشی به‌همراه ساختار درختی"
+
+msgid "Choose every metadata layer to attach to exported articles."
+msgstr "لایه‌های اطلاعاتی دلخواه برای خروجی همراه با مقالات را انتخاب کنید."
+
+msgid "Chunked processing minimizes memory usage"
+msgstr "پردازش تکه‌ای مصرف حافظه رم را به حداقل می‌رساند"
+
+msgid "Clean Temporary Workspaces"
+msgstr "پاک‌سازی پوشه‌های موقت"
+
+msgid "Cleaned up %d stale temporary workspace(s)."
+msgstr "تعداد %d فضای کاری موقت قدیمی پاک‌سازی شد."
+
+msgid "Clear"
+msgstr "پاک‌سازی"
+
+msgid "Clear License"
+msgstr "حذف لایسنس"
+
+msgid "Clear selected log entries?"
+msgstr "آیا از پاک‌سازی لاگ‌ها مطمئن هستید؟"
+
+msgid "Close"
+msgstr "بستن"
+
+msgid "Collecting and deduplicating media files..."
+msgstr "در حال جمع‌آوری و حذف تکراری‌های رسانه..."
+
+msgid "Comments (Threaded)"
+msgstr "دیدگاه‌ها (ساختار تودرتو)"
+
+msgid "Commercial WordPress content backup & custom PHP migration engine"
+msgstr "موتور تجاری بکاپ‌گیری محتوا و مهاجرت از وردپرس به سایت PHP اختصاصی"
+
+msgid "Completed Archives"
+msgstr "آرشیوهای تکمیل‌شده"
+
+msgid "Configure a server cron pointing to wp-cron.php"
+msgstr "یک کرون‌جاب سرور روی wp-cron.php تنظیم کنید"
+
+msgid "Configure your Rightchin verification endpoint and license key to activate."
+msgstr "برای فعال‌سازی، آدرس API راستچین و کلید لایسنس را وارد نمایید."
+
+msgid "Configure your Zhaket Guard token/endpoint and license key to activate."
+msgstr "برای فعال‌سازی، توکن و آدرس API ژاکت گارد را وارد نمایید."
+
+msgid "Content Scope & Filters"
+msgstr "محدوده محتوا و فیلترها"
+
+msgid "Control language, Jalali dates, batch defaults, white-label title, and uninstall behavior."
+msgstr "تنظیم زبان رابط، تاریخ شمسی، اندازه دسته‌ها، برندینگ سفید و رفتار هنگام حذف افزونه."
+
+msgid "Copied to clipboard."
+msgstr "در حافظه کپی شد."
+
+msgid "Copy"
+msgstr "کپی"
+
+msgid "Could not open archive stream."
+msgstr "امکان باز کردن جریان دانلود فایل وجود ندارد."
+
+msgid "Create Scheduled Backup"
+msgstr "ایجاد زمان‌بندی بکاپ"
+
+msgid "Created"
+msgstr "تاریخ ایجاد"
+
+msgid "Custom PHP Site Integration"
+msgstr "اتصال به سایت PHP اختصاصی"
+
+msgid "Custom fields excluding internal WP locks"
+msgstr "فیلدهای سفارشی به‌جز کلیدهای داخلی و قفل‌های وردپرس"
+
+msgid "DOM & XML Extensions"
+msgstr "افزونه‌های DOM و XML"
+
+msgid "Daily"
+msgstr "روزانه"
+
+msgid "Daily Full Article Backup"
+msgstr "بکاپ کامل روزانه مقالات"
+
+msgid "Dashboard"
+msgstr "داشبورد"
+
+msgid "Default Media Batch"
+msgstr "تعداد رسانه در هر دسته"
+
+msgid "Default Post Batch"
+msgstr "تعداد مقاله در هر دسته"
+
+msgid "Delete Archive"
+msgstr "حذف آرشیو"
+
+msgid "Delete Data on Uninstall"
+msgstr "حذف اطلاعات هنگام حذف افزونه"
+
+msgid "Delete Schedule"
+msgstr "حذف زمان‌بندی"
+
+msgid "Delete this backup archive permanently?"
+msgstr "آیا این آرشیو بکاپ برای همیشه حذف شود؟"
+
+msgid "Delete this scheduled backup profile?"
+msgstr "آیا این زمان‌بندی حذف شود؟"
+
+msgid "Deleted backup archive #%d (%s)."
+msgstr "آرشیو بکاپ شماره #%d (%s) حذف شد."
+
+msgid "Details"
+msgstr "جزئیات"
+
+msgid "Development / Unrestricted"
+msgstr "حالت توسعه / بدون محدودیت"
+
+msgid "Development / Unrestricted Mode"
+msgstr "حالت توسعه / آزاد"
+
+msgid "Disabled"
+msgstr "غیرفعال"
+
+msgid "Download"
+msgstr "دانلود"
+
+msgid "Download External Images"
+msgstr "دانلود تصاویر خارجی"
+
+msgid "Download ZIP"
+msgstr "دانلود ZIP"
+
+msgid "Download missing media CSV"
+msgstr "دانلود گزارش CSV تصاویر مفقود"
+
+msgid "Draft"
+msgstr "پیش‌نویس"
+
+msgid "Dry-Run Preview & Audit"
+msgstr "پیش‌نمایش و ممیزی (Dry-Run)"
+
+msgid "Dry-run audit completed."
+msgstr "ممیزی پیش‌نمایش با موفقیت پایان یافت."
+
+msgid "Enable Media Extraction"
+msgstr "فعال‌سازی استخراج رسانه"
+
+msgid "Enable this schedule immediately"
+msgstr "فعال‌سازی فوری این زمان‌بندی"
+
+msgid "Enabled"
+msgstr "فعال"
+
+msgid "English (LTR)"
+msgstr "انگلیسی (چپ‌به‌راست)"
+
+msgid "Ensures safe UTF-8 handling for Persian content"
+msgstr "پردازش امن یونیکد UTF-8 برای محتوای فارسی"
+
+msgid "Error"
+msgstr "خطا"
+
+msgid "Exact Referenced Files"
+msgstr "فایل‌های دقیقاً ارجاع‌شده"
+
+msgid "Excel UTF-8 BOM sheets"
+msgstr "فایل‌های CSV سازگار با اکسل"
+
+msgid "Execution Logs"
+msgstr "لاگ‌های اجرا"
+
+msgid "Export Formats & Performance"
+msgstr "فرمت‌های خروجی و کارایی"
+
+msgid "Export Package Structure"
+msgstr "ساختار بسته خروجی"
+
+msgid "Export failed. Check logs for details."
+msgstr "عملیات خروجی ناموفق بود. لاگ‌ها را بررسی کنید."
+
+msgid "Export post comments with parent reply tree"
+msgstr "خروجی دیدگاه‌های مقاله با ساختار پاسخ‌های تودرتو"
+
+msgid "Exported Media Files"
+msgstr "رسانه‌های خروجی گرفته‌شده"
+
+msgid "Extract anchor href links pointing to media files"
+msgstr "استخراج لینک‌های مستقیم فایل‌های رسانه و PDF"
+
+msgid "Extract featured images, inline content images, galleries, srcset variants, and CSS backgrounds."
+msgstr "استخراج تصویر شاخص، تصاویر داخل محتوا، گالری‌ها، نسخه‌های srcset و تصاویر پس‌زمینه CSS."
+
+msgid "Extracted %d posts and queued %d unique media items."
+msgstr "تعداد %d نوشته استخراج شد و %d رسانه یکتا در صف قرار گرفت."
+
+msgid "Extracting articles and metadata..."
+msgstr "در حال استخراج مقالات و متادیتا..."
+
+msgid "Extracts featured, inline, srcset, gallery & CSS background images."
+msgstr "تصاویر شاخص، داخل متن، srcset، گالری و پس‌زمینه CSS را استخراج می‌کند."
+
+msgid "Featured Images"
+msgstr "تصاویر شاخص"
+
+msgid "Featured, inline, gallery & srcset images"
+msgstr "تصاویر شاخص، داخل محتوا، گالری و srcset"
+
+msgid "Filter"
+msgstr "فیلتر"
+
+msgid "Finalized export files (%d files ready to zip)."
+msgstr "فایل‌های خروجی آماده شدند (%d فایل آماده فشرده‌سازی)."
+
+msgid "Flat (media/filename.ext)"
+msgstr "ساختار مسطح (media/filename.ext)"
+
+msgid "Folder Organization"
+msgstr "الگوی پوشه‌بندی تصاویر"
+
+msgid "Free Disk Space"
+msgstr "فضای آزاد دیسک"
+
+msgid "Free disk space by cleaning orphaned staging workspaces."
+msgstr "با پاک‌سازی پوشه‌های موقت بلااستفاده، فضای دیسک را آزاد کنید."
+
+msgid "Frequency"
+msgstr "دوره تکرار"
+
+msgid "From Date (Gregorian)"
+msgstr "از تاریخ (میلادی)"
+
+msgid "Galleries & Gutenberg Blocks"
+msgstr "گالری‌ها و بلوک‌های گوتنبرگ"
+
+msgid "General Settings"
+msgstr "تنظیمات عمومی"
+
+msgid "Generating JSON, SQL, CSV, Markdown and manifest..."
+msgstr "در حال تولید فایل‌های JSON، SQL، CSV، Markdown و مانیفست..."
+
+msgid "Hourly"
+msgstr "ساعتی"
+
+msgid "Import SDK"
+msgstr "کیت ایمپورت"
+
+msgid "In-Content Images"
+msgstr "تصاویر داخل محتوا"
+
+msgid "Include Author Emails"
+msgstr "شامل ایمیل نویسندگان"
+
+msgid "Include responsive image URLs from srcset"
+msgstr "شامل آدرس‌های واکنش‌گرا از صفت srcset"
+
+msgid "Include standalone PHP Importer SDK inside archive"
+msgstr "قرار دادن کیت مستقل ایمپورت PHP داخل بسته ZIP"
+
+msgid "Included Data Layers"
+msgstr "لایه‌های داده خروجی"
+
+msgid "Info"
+msgstr "اطلاع"
+
+msgid "Initializing export job..."
+msgstr "در حال آماده‌سازی عملیات خروجی..."
+
+msgid "Inline background-image: url(...) references"
+msgstr "استخراج آدرس‌های background-image: url(...) در استایل متن"
+
+msgid "Inspect Report"
+msgstr "مشاهده گزارش"
+
+msgid "Integrity check failed for archive #%d."
+msgstr "بررسی سلامت فایل برای آرشیو #%d ناموفق بود."
+
+msgid "Integrity check failed!"
+msgstr "بررسی سلامت بسته ناموفق بود!"
+
+msgid "Integrity verified for archive #%d (%d files)."
+msgstr "سلامت آرشیو #%d تایید شد (%d فایل)."
+
+msgid "Integrity verified: all files match SHA-256 checksums."
+msgstr "سلامت بسته تایید شد: هش SHA-256 تمام فایل‌ها منطبق است."
+
+msgid "Interface Language"
+msgstr "زبان رابط کاربری"
+
+msgid "Invalid job ID."
+msgstr "شناسه عملیات نامعتبر است."
+
+msgid "JSON, SQL, CSV, HTML, Markdown, WXR & PHP Importer SDK."
+msgstr "خروجی JSON، SQL، CSV، HTML، Markdown، WXR و کیت ایمپورت PHP."
+
+msgid "Jalali (Solar Hijri) Dates"
+msgstr "نمایش تاریخ شمسی (جلالی)"
+
+msgid "Job"
+msgstr "عملیات"
+
+msgid "Job #%d failed: %s"
+msgstr "عملیات #%d با خطا متوقف شد: %s"
+
+msgid "Job #%d was cancelled by user."
+msgstr "عملیات #%d توسط کاربر لغو شد."
+
+msgid "Job cancelled."
+msgstr "عملیات لغو شد."
+
+msgid "Job not found."
+msgstr "عملیات پیدا نشد."
+
+msgid "Job paused."
+msgstr "عملیات متوقف (Pause) شد."
+
+msgid "Job resumed."
+msgstr "عملیات از سر گرفته شد."
+
+msgid "Keep Last N Archives"
+msgstr "نگهداری آخرین N آرشیو"
+
+msgid "Keep Original HTML"
+msgstr "حفظ HTML اصلی"
+
+msgid "Keyword Filter"
+msgstr "فیلتر کلیدواژه"
+
+msgid "Label / Filename"
+msgstr "عنوان / نام فایل"
+
+msgid "Level"
+msgstr "سطح"
+
+msgid "License Key / Token"
+msgstr "کلید لایسنس / توکن"
+
+msgid "License Provider"
+msgstr "ارائه‌دهنده لایسنس"
+
+msgid "License Required"
+msgstr "نیازمند لایسنس"
+
+msgid "License activated."
+msgstr "لایسنس با موفقیت فعال شد."
+
+msgid "License verification failed."
+msgstr "اعتبارسنجی لایسنس ناموفق بود."
+
+msgid "Linked Files (PDF/Images)"
+msgstr "فایل‌های لینک‌شده (PDF/تصویر)"
+
+msgid "Local file not found on disk"
+msgstr "فایل محلی روی دیسک یافت نشد"
+
+msgid "Logs"
+msgstr "گزارش‌ها و لاگ"
+
+msgid "Maintenance Tools"
+msgstr "ابزارهای نگهداری"
+
+msgid "Manual temp cleanup removed %d directory(s)."
+msgstr "پاک‌سازی دستی تعداد %d پوشه موقت را حذف کرد."
+
+msgid "Map exported WordPress articles cleanly into your own custom PHP tables."
+msgstr "مقالات خروجی وردپرس را به‌سادگی در جدول‌های اختصاصی سایت PHP خود ثبت کنید."
+
+msgid "Marketplace License Layer"
+msgstr "لایه ماژولار لایسنس مارکت‌پلیس"
+
+msgid "Max Age (days, 0 = off)"
+msgstr "حداکثر عمر (روز، ۰ = غیرفعال)"
+
+msgid "Max Execution Time"
+msgstr "حداکثر زمان اجرای PHP"
+
+msgid "Media"
+msgstr "رسانه"
+
+msgid "Media / Missing"
+msgstr "رسانه / مفقود"
+
+msgid "Media Batch Size"
+msgstr "اندازه دسته رسانه"
+
+msgid "Media Extraction & URL Rewriting"
+msgstr "استخراج رسانه و بازنویسی آدرس‌ها"
+
+msgid "Media complete: %d copied, %d deduped, %d missing, %d skipped."
+msgstr "پردازش رسانه تمام شد: %d کپی، %d حذف تکراری، %d مفقود، %d رد شده."
+
+msgid "Message"
+msgstr "پیام"
+
+msgid "Metadata & SHA-256 checksums for every file"
+msgstr "فراداده و هش SHA-256 برای تک‌تک فایل‌ها"
+
+msgid "Missing"
+msgstr "مفقود"
+
+msgid "Missing local media file: %s"
+msgstr "فایل رسانه محلی یافت نشد: %s"
+
+msgid "Modular adapters ready for Rightchin (RTL-Theme) and Zhaket Guard APIs."
+msgstr "آداپتورهای ماژولار آماده اتصال به API راستچین و ژاکت گارد."
+
+msgid "Monthly"
+msgstr "ماهانه"
+
+msgid "Multi-Format Bundle"
+msgstr "بسته چندفرمتی"
+
+msgid "Multibyte String (mbstring)"
+msgstr "افزونه رشته‌های چندبایتی (mbstring)"
+
+msgid "MySQL utf8mb4 schema + data"
+msgstr "ساختار و داده MySQL با یونیکد utf8mb4"
+
+msgid "Name"
+msgstr "نام"
+
+msgid "New Backup"
+msgstr "بکاپ جدید"
+
+msgid "New Export"
+msgstr "خروجی جدید"
+
+msgid "Next Run"
+msgstr "اجرای بعدی"
+
+msgid "No automated backup schedules configured yet."
+msgstr "هنوز زمان‌بندی خودکاری تعریف نشده است."
+
+msgid "No backup archives created yet. Run your first export to prepare your custom PHP migration package."
+msgstr "هنوز آرشیو بکاپی ساخته نشده است. اولین خروجی خود را برای مهاجرت به PHP اختصاصی اجرا کنید."
+
+msgid "No backup archives found yet."
+msgstr "هنوز آرشیو بکاپی وجود ندارد."
+
+msgid "No log entries recorded yet."
+msgstr "هنوز گزارشی ثبت نشده است."
+
+msgid "No missing media issues detected."
+msgstr "هیچ تصویر مفقود یا شکسته‌ای شناسایی نشد."
+
+msgid "Normalized Yoast SEO & Rank Math meta tags"
+msgstr "متاتگ‌های استانداردشده Yoast SEO و Rank Math"
+
+msgid "Not Writable"
+msgstr "غیرقابل نوشتن"
+
+msgid "Notification Email"
+msgstr "ایمیل اعلان"
+
+msgid "Once Monthly (PostVault)"
+msgstr "ماهی یک‌بار (PostVault)"
+
+msgid "Once Weekly (PostVault)"
+msgstr "هفته‌ای یک‌بار (PostVault)"
+
+msgid "Open PostVault"
+msgstr "باز کردن پُست‌والت"
+
+msgid "Optional keyword..."
+msgstr "کلیدواژه اختیاری..."
+
+msgid "Optional user_email field inside authors export"
+msgstr "قرار دادن فیلد user_email در خروجی نویسندگان"
+
+msgid "PHP Importer"
+msgstr "ایمپورت PHP"
+
+msgid "PHP Memory Limit"
+msgstr "محدودیت حافظه PHP"
+
+msgid "PHP Version"
+msgstr "نسخه PHP"
+
+msgid "Packaging ZIP archive..."
+msgstr "در حال بسته‌بندی فایل ZIP..."
+
+msgid "Pause"
+msgstr "توقف موقت"
+
+msgid "Paused"
+msgstr "متوقف"
+
+msgid "Pending Review"
+msgstr "در انتظار بررسی"
+
+msgid "Permission denied."
+msgstr "عدم دسترسی مجاز."
+
+msgid "Persian (RTL)"
+msgstr "فارسی (راست‌به‌چپ)"
+
+msgid "Please enter a valid Rightchin license key."
+msgstr "لطفاً کلید لایسنس معتبر راستچین را وارد کنید."
+
+msgid "Please enter a valid Zhaket license token."
+msgstr "لطفاً توکن لایسنس معتبر ژاکت را وارد کنید."
+
+msgid "Post Statuses"
+msgstr "وضعیت نوشته‌ها"
+
+msgid "Post Types"
+msgstr "انواع پست (Post Types)"
+
+msgid "Post thumbnails & metadata"
+msgstr "تصویر شاخص و اطلاعات آن"
+
+msgid "PostVault"
+msgstr "پُست‌والت"
+
+msgid "PostVault requires PHP %1$s or higher. Your server is running PHP %2$s."
+msgstr "افزونه پُست‌والت به PHP نسخه %1$s یا بالاتر نیاز دارد. نسخه فعلی سرور شما %2$s است."
+
+msgid "PostVault sections"
+msgstr "بخش‌های پُست‌والت"
+
+msgid "Posts"
+msgstr "نوشته‌ها"
+
+msgid "Posts Batch Size"
+msgstr "اندازه دسته مقالات"
+
+msgid "Prefer Full Original Image"
+msgstr "اولویت با تصویر اصلی و کامل"
+
+msgid "Preparing..."
+msgstr "در حال آماده‌سازی..."
+
+msgid "Preserve content_raw alongside rewritten content"
+msgstr "نگهداری محتوای اصلی (content_raw) در کنار محتوای بازنویسی‌شده"
+
+msgid "Preview sampled first batch of matching items for speed."
+msgstr "برای سرعت بیشتر، اولین بخش از محتوای منطبق نمونه‌برداری شد."
+
+msgid "Private"
+msgstr "خصوصی"
+
+msgid "Protected local backup storage with SHA-256 integrity verification."
+msgstr "ذخیره‌سازی امن محلی با بررسی سلامت SHA-256 فایل‌ها."
+
+msgid "Public author info (no password hashes)"
+msgstr "اطلاعات عمومی نویسنده (بدون هش رمز عبور)"
+
+msgid "Published"
+msgstr "منتشرشده"
+
+msgid "Quickly inspect or download your latest migration packages."
+msgstr "آخرین بسته‌های مهاجرت خود را بررسی یا دانلود کنید."
+
+msgid "Ready"
+msgstr "آماده"
+
+msgid "Ready for automated backups"
+msgstr "آماده برای بکاپ‌گیری خودکار"
+
+msgid "Recent Backup Archives"
+msgstr "آخرین آرشیوهای بکاپ"
+
+msgid "Recommended: PHP 8.0 or higher"
+msgstr "توصیه‌شده: PHP نسخه ۸.۰ یا بالاتر"
+
+msgid "Remove database tables, options & backup archives if plugin is deleted"
+msgstr "حذف جداول دیتابیس، تنظیمات و آرشیوها هنگام حذف کامل افزونه"
+
+msgid "Report not found inside archive."
+msgstr "فایل گزارش داخل آرشیو یافت نشد."
+
+msgid "Request failed. Please try again."
+msgstr "درخواست ناموفق بود. لطفاً دوباره تلاش کنید."
+
+msgid "Requested file not found or unreadable."
+msgstr "فایل درخواستی یافت نشد یا قابل خواندن نیست."
+
+msgid "Required to build export ZIP packages"
+msgstr "برای ساخت بسته‌های خروجی ZIP ضروری است"
+
+msgid "Resolution Mode"
+msgstr "حالت انتخاب کیفیت تصویر"
+
+msgid "Resume"
+msgstr "ادامه"
+
+msgid "Resume Job"
+msgstr "ادامه عملیات"
+
+msgid "Retention"
+msgstr "نگهداری"
+
+msgid "Retention policy pruned %d old backup archive(s)."
+msgstr "سیاست نگهداری تعداد %d آرشیو قدیمی را حذف کرد."
+
+msgid "Rewrite image URLs inside exported HTML, srcset, CSS, and Markdown to match Target Media Base"
+msgstr "بازنویسی آدرس تصاویر در HTML، srcset، CSS و Markdown طبق مسیر پایه هدف"
+
+msgid "Rightchin (RTL-Theme) Adapter"
+msgstr "آداپتور راستچین (RTL-Theme)"
+
+msgid "Rightchin (RTL-Theme) License API"
+msgstr "API لایسنس راستچین"
+
+msgid "Rightchin license cleared from this site."
+msgstr "لایسنس راستچین از این سایت پاک شد."
+
+msgid "Rightchin license is active."
+msgstr "لایسنس راستچین فعال است."
+
+msgid "Run Migration Export"
+msgstr "اجرای خروجی مهاجرت"
+
+msgid "Run Now"
+msgstr "اجرای فوری"
+
+msgid "Run directly from your server terminal with zero WordPress or Composer dependencies."
+msgstr "اجرای مستقیم از ترمینال سرور بدون نیاز به وردپرس یا Composer."
+
+msgid "Running in unrestricted mode. Switch provider to Rightchin or Zhaket when publishing to a marketplace."
+msgstr "در حالت توسعه/آزاد اجرا می‌شود. هنگام انتشار تجاری، ارائه‌دهنده را به راستچین یا ژاکت تغییر دهید."
+
+msgid "SEO Metadata"
+msgstr "متادیتای سئو (SEO)"
+
+msgid "SHA-256 Deduplication"
+msgstr "حذف تکراری با SHA-256"
+
+msgid "SQL Table Prefix"
+msgstr "پیشوند جداول SQL"
+
+msgid "SSRF-protected remote image fetcher"
+msgstr "دریافت‌کننده امن تصاویر خارجی با محافظت SSRF"
+
+msgid "Save Schedule"
+msgstr "ذخیره زمان‌بندی"
+
+msgid "Save Settings"
+msgstr "ذخیره تنظیمات"
+
+msgid "Saved schedule #%d (%s)."
+msgstr "زمان‌بندی #%d (%s) ذخیره شد."
+
+msgid "Scan complete: %d matching items queued."
+msgstr "اسکن تکمیل شد: %d مورد منطبق در صف قرار گرفت."
+
+msgid "Scanning content and auditing media..."
+msgstr "در حال اسکن محتوا و بررسی تصاویر..."
+
+msgid "Scanning matching posts..."
+msgstr "در حال اسکن نوشته‌های منطبق..."
+
+msgid "Schedule Name"
+msgstr "نام زمان‌بندی"
+
+msgid "Schedule not found."
+msgstr "زمان‌بندی پیدا نشد."
+
+msgid "Scheduled"
+msgstr "زمان‌بندی‌شده"
+
+msgid "Scheduled Backup"
+msgstr "بکاپ زمان‌بندی‌شده"
+
+msgid "Scheduled backups reuse the export configuration selected in the New Export tab."
+msgstr "بکاپ‌های زمان‌بندی‌شده از تنظیمات انتخاب‌شده در تب خروجی جدید استفاده می‌کنند."
+
+msgid "Schedules"
+msgstr "زمان‌بندی خودکار"
+
+msgid "Search archives..."
+msgstr "جستجوی آرشیو..."
+
+msgid "Search logs..."
+msgstr "جستجو در لاگ‌ها..."
+
+msgid "Security token expired or invalid. Please reload the page."
+msgstr "توکن امنیتی منقضی یا نامعتبر است. صفحه را تازه‌سازی کنید."
+
+msgid "Select one or more output profiles to bundle inside the ZIP package."
+msgstr "یک یا چند فرمت خروجی را برای قرارگیری در بسته ZIP انتخاب کنید."
+
+msgid "Select which post types, statuses, and filters to include in this migration package."
+msgstr "انواع پست، وضعیت‌ها و فیلترهای دلخواه را برای این بسته مهاجرت انتخاب کنید."
+
+msgid "Server capabilities verified for safe chunked backup processing."
+msgstr "قابلیت‌های سرور برای بکاپ‌گیری دسته‌ای و امن بررسی شده‌اند."
+
+msgid "Settings"
+msgstr "تنظیمات و لایسنس"
+
+msgid "Settings saved successfully."
+msgstr "تنظیمات با موفقیت ذخیره شد."
+
+msgid "Show Persian Jalali dates inside tables and reports"
+msgstr "نمایش تاریخ‌های شمسی داخل جداول و گزارش‌ها"
+
+msgid "Site Content Items"
+msgstr "مجموع محتوای سایت"
+
+msgid "Size"
+msgstr "حجم"
+
+msgid "Smart Media Rewrite"
+msgstr "بازنویسی هوشمند رسانه"
+
+msgid "Source"
+msgstr "منبع"
+
+msgid "Srcset Responsive Variants"
+msgstr "نسخه‌های واکنش‌گرای srcset"
+
+msgid "Standalone article pages"
+msgstr "صفحات مستقل HTML هر مقاله"
+
+msgid "Standalone articles & YAML frontmatter .md files"
+msgstr "مقالات مستقل HTML و فایل‌های مارک‌داون با YAML"
+
+msgid "Start Export Package"
+msgstr "شروع ساخت بسته بکاپ"
+
+msgid "Start First Backup"
+msgstr "شروع اولین بکاپ"
+
+msgid "Started export job #%d (%s)"
+msgstr "عملیات خروجی #%d (%s) آغاز شد"
+
+msgid "Status"
+msgstr "وضعیت"
+
+msgid "Structured + schema"
+msgstr "ساختاریافته + JSON Schema"
+
+msgid "Structured ACF fields & ACF image/gallery assets"
+msgstr "فیلدهای ساختاریافته ACF و تصاویر/گالری‌های آن"
+
+msgid "Success"
+msgstr "موفق"
+
+msgid "System Health & Readiness"
+msgstr "سلامت و آمادگی سرور"
+
+msgid "Target Media Base URL / Path"
+msgstr "مسیر پایه تصاویر در سایت جدید"
+
+msgid "Taxonomies"
+msgstr "طبقه‌بندی‌ها"
+
+msgid "Temp Cleanup (hours)"
+msgstr "پاک‌سازی موقت (ساعت)"
+
+msgid "Timestamp"
+msgstr "زمان ثبت"
+
+msgid "To Date (Gregorian)"
+msgstr "تا تاریخ (میلادی)"
+
+msgid "Track export jobs, media warnings, integrity checks, and scheduler runs."
+msgstr "پیگیری عملیات خروجی، هشدارهای رسانه، تایید سلامت و اجراهای زمان‌بندی‌شده."
+
+msgid "Trigger a manual run or remove existing schedules."
+msgstr "اجرای دستی یک زمان‌بندی یا حذف زمان‌بندی‌های موجود."
+
+msgid "Twice Daily"
+msgstr "دو بار در روز"
+
+msgid "Unknown"
+msgstr "نامشخص"
+
+msgid "Unlimited"
+msgstr "نامحدود"
+
+msgid "Unrestricted mode does not require license deactivation."
+msgstr "حالت آزاد نیازی به غیرفعال‌سازی لایسنس ندارد."
+
+msgid "Updated plugin settings."
+msgstr "تنظیمات افزونه به‌روزرسانی شد."
+
+msgid "Used for HTML parsing and WXR XML output"
+msgstr "برای تحلیل HTML و تولید خروجی WXR XML استفاده می‌شود"
+
+msgid "Verification API Endpoint (optional)"
+msgstr "آدرس API اعتبارسنجی (اختیاری)"
+
+msgid "Verify SHA-256 Integrity"
+msgstr "بررسی سلامت SHA-256"
+
+msgid "Verify SHA-256 integrity, inspect export reports, download ZIP bundles, or remove old backups."
+msgstr "اعتبارسنجی SHA-256، مشاهده گزارش‌ها، دانلود بسته‌های ZIP یا حذف بکاپ‌های قدیمی."
+
+msgid "Verifying SHA-256 checksums..."
+msgstr "در حال اعتبارسنجی هش SHA-256..."
+
+msgid "View All"
+msgstr "مشاهده همه"
+
+msgid "Visual summary & missing images report"
+msgstr "خلاصه تصویری و لیست تصاویر مفقود"
+
+msgid "WP-Cron Scheduler"
+msgstr "زمان‌بند WP-Cron"
+
+msgid "Warning"
+msgstr "هشدار"
+
+msgid "Weekly"
+msgstr "هفتگی"
+
+msgid "White-Label Title (optional)"
+msgstr "نام سفارشی افزونه (White-Label)"
+
+msgid "WordPress import format"
+msgstr "فرمت استاندارد درون‌ریزی وردپرس"
+
+msgid "Writable"
+msgstr "قابل نوشتن"
+
+msgid "YAML frontmatter .md"
+msgstr "فایل مارک‌داون با YAML"
+
+msgid "Year / Month (media/YYYY/MM/)"
+msgstr "سال / ماه (media/YYYY/MM/)"
+
+msgid "You do not have permission to access this page."
+msgstr "شما مجوز دسترسی به این صفحه را ندارید."
+
+msgid "You do not have permission to perform this action."
+msgstr "شما مجوز انجام این عملیات را ندارید."
+
+msgid "You have an incomplete or paused export job ready to resume."
+msgstr "یک عملیات بکاپ ناتمام یا متوقف‌شده برای ادامه در دسترس است."
+
+msgid "Zhaket Guard Adapter"
+msgstr "آداپتور ژاکت گارد"
+
+msgid "Zhaket Guard License API"
+msgstr "API لایسنس ژاکت گارد"
+
+msgid "Zhaket license activated."
+msgstr "لایسنس ژاکت فعال شد."
+
+msgid "Zhaket license cleared from this site."
+msgstr "لایسنس ژاکت از این سایت پاک شد."
+
+msgid "Zhaket license is active."
+msgstr "لایسنس ژاکت فعال است."
+
+msgid "Zhaket license validation failed."
+msgstr "اعتبارسنجی لایسنس ژاکت ناموفق بود."
+
+msgid "ZipArchive Extension"
+msgstr "افزونه ZipArchive"
+
+msgid "[gallery] shortcode, core/gallery, cover & WC gallery"
+msgstr "شورت‌کد [gallery]، بلوک‌های core/gallery و گالری ووکامرس"
+
+msgid "e.g. Pre-migration full blog backup"
+msgstr "مثلاً: بکاپ کامل مقالات قبل از مهاجرت"
+
+msgid "missing"
+msgstr "مفقود"
+
+msgid "src, data-src, data-lazy-src & picture tags"
+msgstr "صفت‌های src، data-src، data-lazy-src و تگ picture"
