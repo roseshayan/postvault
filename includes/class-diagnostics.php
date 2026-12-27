@@ -27,8 +27,26 @@ final class Diagnostics
     public function run(): array
     {
         $storage_dir = $this->storage->base_dir();
-        $uploads_writable = is_dir($storage_dir) ? wp_is_writable($storage_dir) : wp_is_writable(dirname($storage_dir));
-        $free_space = @disk_free_space(is_dir($storage_dir) ? $storage_dir : ABSPATH);
+        $uploads_writable = false;
+        try {
+            $check_dir = is_dir($storage_dir) ? $storage_dir : dirname($storage_dir);
+            if ($check_dir !== '' && is_dir($check_dir)) {
+                $uploads_writable = wp_is_writable($check_dir);
+            }
+        } catch (\Throwable $e) {
+            $uploads_writable = false;
+        }
+
+        $free_space = false;
+        if (self::is_function_enabled('disk_free_space')) {
+            try {
+                $target_dir = is_dir($storage_dir) ? $storage_dir : ABSPATH;
+                $free_space = @disk_free_space($target_dir);
+            } catch (\Throwable $e) {
+                $free_space = false;
+            }
+        }
+
         $memory_limit = (string) ini_get('memory_limit');
         $memory_bytes = self::parse_size($memory_limit);
         $max_exec = (int) ini_get('max_execution_time');
@@ -102,6 +120,22 @@ final class Diagnostics
     }
 
     /**
+     * Check whether a PHP function exists and is not disabled by php.ini disable_functions.
+     */
+    private static function is_function_enabled(string $name): bool
+    {
+        if (!function_exists($name)) {
+            return false;
+        }
+        $disabled = (string) ini_get('disable_functions');
+        if ($disabled === '') {
+            return true;
+        }
+        $list = array_map('trim', explode(',', strtolower($disabled)));
+        return !in_array(strtolower($name), $list, true);
+    }
+
+    /**
      * Parse php.ini shorthand size strings (e.g. "256M", "1G") into bytes.
      */
     public static function parse_size(string $val): int
@@ -136,17 +170,23 @@ final class Diagnostics
         $excluded = ['attachment', 'revision', 'nav_menu_item', 'wp_block', 'wp_template', 'wp_template_part', 'wp_navigation', 'wp_global_styles', 'wp_font_family', 'wp_font_face'];
 
         foreach ($types as $slug => $obj) {
-            if (in_array($slug, $excluded, true)) {
+            if (in_array($slug, $excluded, true) || !is_object($obj)) {
                 continue;
             }
             $counts = wp_count_posts($slug);
-            $publish = (int) ($counts->publish ?? 0);
-            $draft = (int) ($counts->draft ?? 0);
-            $total = $publish + $draft + (int) ($counts->pending ?? 0) + (int) ($counts->private ?? 0) + (int) ($counts->future ?? 0);
+            $publish = is_object($counts) ? (int) ($counts->publish ?? 0) : 0;
+            $draft = is_object($counts) ? (int) ($counts->draft ?? 0) : 0;
+            $pending = is_object($counts) ? (int) ($counts->pending ?? 0) : 0;
+            $private = is_object($counts) ? (int) ($counts->private ?? 0) : 0;
+            $future = is_object($counts) ? (int) ($counts->future ?? 0) : 0;
+            $total = $publish + $draft + $pending + $private + $future;
+            $label = (isset($obj->labels) && is_object($obj->labels) && !empty($obj->labels->name))
+                ? (string) $obj->labels->name
+                : (string) $slug;
 
             $result[] = [
-                'slug'    => $slug,
-                'label'   => $obj->labels->name ?? $slug,
+                'slug'    => (string) $slug,
+                'label'   => $label,
                 'publish' => $publish,
                 'draft'   => $draft,
                 'total'   => $total,

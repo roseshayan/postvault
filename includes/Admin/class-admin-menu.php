@@ -136,34 +136,45 @@ final class AdminMenu
             wp_die(esc_html__('You do not have permission to access this page.', 'postvault'));
         }
 
-        $active_tab = isset($_GET['tab']) ? sanitize_key((string) $_GET['tab']) : 'dashboard';
-        $allowed_tabs = ['dashboard', 'export', 'archives', 'schedules', 'logs', 'importer', 'settings'];
-        if (!in_array($active_tab, $allowed_tabs, true)) {
-            $active_tab = 'dashboard';
+        try {
+            $active_tab = isset($_GET['tab']) ? sanitize_key((string) $_GET['tab']) : 'dashboard';
+            $allowed_tabs = ['dashboard', 'export', 'archives', 'schedules', 'logs', 'importer', 'settings'];
+            if (!in_array($active_tab, $allowed_tabs, true)) {
+                $active_tab = 'dashboard';
+            }
+
+            $plugin = $this->plugin;
+            $plugin->storage()->ensure_directories();
+            $is_rtl = I18n::is_rtl();
+            $raw_settings = get_option('postvault_settings', []);
+            $settings = wp_parse_args(
+                is_array($raw_settings) ? $raw_settings : [],
+                \PostVault\Installer::default_settings()
+            );
+            $stats = $plugin->db()->get_dashboard_stats();
+            $diagnostics = $plugin->diagnostics()->run();
+            $post_types = $plugin->diagnostics()->available_post_types();
+            $categories = $plugin->diagnostics()->available_categories();
+            $authors = $plugin->diagnostics()->available_authors();
+            $archives = $plugin->archives()->list_archives('', 50);
+            $schedules = $plugin->db()->list_schedules();
+            $logs = $plugin->db()->list_logs(['limit' => 100]);
+            $license = $plugin->license()->status();
+            $active_jobs = $plugin->db()->list_jobs(['status' => 'paused', 'mode' => 'export', 'limit' => 5]);
+            $running_jobs = $plugin->db()->list_jobs(['status' => 'running', 'mode' => 'export', 'limit' => 5]);
+            $resumable_jobs = array_merge($running_jobs, $active_jobs);
+
+            $brand_name = !empty($settings['white_label_name']) ? (string) $settings['white_label_name'] : __('PostVault', 'postvault');
+            $storage_usage = $plugin->storage()->directory_size($plugin->storage()->archives_dir());
+
+            include POSTVAULT_DIR . 'templates/admin/layout.php';
+        } catch (\Throwable $e) {
+            error_log(sprintf('[PostVault] Admin render error: %s in %s:%d', $e->getMessage(), $e->getFile(), $e->getLine()));
+            echo '<div class="wrap"><div class="notice notice-error"><p><strong>PostVault Error:</strong> '
+                . esc_html($e->getMessage())
+                . ' <br><code>'
+                . esc_html(basename($e->getFile()) . ':' . $e->getLine())
+                . '</code></p></div></div>';
         }
-
-        $plugin = $this->plugin;
-        $is_rtl = I18n::is_rtl();
-        $settings = wp_parse_args(
-            (array) get_option('postvault_settings', []),
-            \PostVault\Installer::default_settings()
-        );
-        $stats = $plugin->db()->get_dashboard_stats();
-        $diagnostics = $plugin->diagnostics()->run();
-        $post_types = $plugin->diagnostics()->available_post_types();
-        $categories = $plugin->diagnostics()->available_categories();
-        $authors = $plugin->diagnostics()->available_authors();
-        $archives = $plugin->archives()->list_archives('', 50);
-        $schedules = $plugin->db()->list_schedules();
-        $logs = $plugin->db()->list_logs(['limit' => 100]);
-        $license = $plugin->license()->status();
-        $active_jobs = $plugin->db()->list_jobs(['status' => 'paused', 'mode' => 'export', 'limit' => 5]);
-        $running_jobs = $plugin->db()->list_jobs(['status' => 'running', 'mode' => 'export', 'limit' => 5]);
-        $resumable_jobs = array_merge($running_jobs, $active_jobs);
-
-        $brand_name = !empty($settings['white_label_name']) ? (string) $settings['white_label_name'] : __('PostVault', 'postvault');
-        $storage_usage = $plugin->storage()->directory_size($plugin->storage()->archives_dir());
-
-        include POSTVAULT_DIR . 'templates/admin/layout.php';
     }
 }

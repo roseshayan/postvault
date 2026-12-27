@@ -242,17 +242,21 @@ final class Storage
      */
     public function directory_size(string $dir): int
     {
-        if (!is_dir($dir)) {
+        if ($dir === '' || !is_dir($dir) || !is_readable($dir)) {
             return 0;
         }
         $bytes = 0;
-        $iterator = new \RecursiveIteratorIterator(
-            new \RecursiveDirectoryIterator($dir, \FilesystemIterator::SKIP_DOTS)
-        );
-        foreach ($iterator as $file) {
-            if ($file->isFile()) {
-                $bytes += (int) $file->getSize();
+        try {
+            $iterator = new \RecursiveIteratorIterator(
+                new \RecursiveDirectoryIterator($dir, \FilesystemIterator::SKIP_DOTS)
+            );
+            foreach ($iterator as $file) {
+                if ($file->isFile()) {
+                    $bytes += (int) @$file->getSize();
+                }
             }
+        } catch (\Throwable $e) {
+            return 0;
         }
         return $bytes;
     }

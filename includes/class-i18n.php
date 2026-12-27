@@ -27,13 +27,15 @@ final class I18n
         // Load exact requested plugin locale file if user overrides WP locale on PostVault screens.
         if ($locale !== $wp_locale && self::is_postvault_request()) {
             $mo_file = POSTVAULT_DIR . 'languages/postvault-' . $locale . '.mo';
-            $php_file = POSTVAULT_DIR . 'languages/postvault-' . $locale . '.l10n.php';
 
             unload_textdomain('postvault');
-            if (is_file($php_file) && function_exists('load_textdomain')) {
-                load_textdomain('postvault', $mo_file, $locale);
-            } elseif (is_file($mo_file)) {
-                load_textdomain('postvault', $mo_file);
+            if (is_file($mo_file) && function_exists('load_textdomain')) {
+                $wp_ver = isset($GLOBALS['wp_version']) ? (string) $GLOBALS['wp_version'] : '0';
+                if (version_compare($wp_ver, '6.5', '>=')) {
+                    load_textdomain('postvault', $mo_file, $locale);
+                } else {
+                    load_textdomain('postvault', $mo_file);
+                }
             }
             return;
         }

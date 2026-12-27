@@ -462,10 +462,11 @@ final class Database
     public function add_log(string $level, string $message, int $job_id = 0, array $context = []): void
     {
         $level = in_array($level, ['info', 'warning', 'error', 'success'], true) ? $level : 'info';
+        $safe_msg = function_exists('mb_substr') ? mb_substr($message, 0, 1000) : substr($message, 0, 1000);
         $this->wpdb->insert($this->logs_table(), [
             'job_id'       => $job_id,
             'level'        => $level,
-            'message'      => mb_substr($message, 0, 1000),
+            'message'      => $safe_msg,
             'context_json' => wp_json_encode($context, JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES),
             'created_at'   => gmdate('Y-m-d H:i:s'),
         ]);
